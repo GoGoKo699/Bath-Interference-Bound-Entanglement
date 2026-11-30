@@ -2,7 +2,7 @@
 
 The exact onset laws in [Exact thresholds](exact_thresholds.md) are proved at infinite temperature. Their physical mechanism is not confined to a maximally mixed stationary state: the Davies model in [Model](model.md) has a strictly PPT, non-entanglement-breaking channel at the explicit positive dimensionless inverse temperature $`\beta=10^{-4}`$. Here $`\beta=\beta_{\mathrm{phys}}E_0`$ and $`t=\kappa t_{\mathrm{phys}}`$ as defined in the model page.
 
-The proof uses strict spectral margins at $`\beta=0`$ and a quantitative channel perturbation bound. It certifies a neighborhood of admissible thermal generators, not merely a single exactly symmetric point. It does not give exact finite-temperature onset times or a uniform weak-interference theorem at fixed positive temperature.
+The proof uses strict spectral margins at $`\beta=0`$ and a quantitative channel perturbation bound. It certifies a neighborhood of admissible thermal generators. The [clustered detuning analysis](detuning.md#a-strict-positive-temperature-point) gives a second positive-temperature certificate for a split frequency pair. Both proofs give strict interior points. Exact thermal onset times and a uniform weak-interference law at fixed positive temperature remain open.
 
 ## A strict reference point
 

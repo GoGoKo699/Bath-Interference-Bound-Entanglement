@@ -4,8 +4,7 @@
 Run from the repository root:
     python verification/run_all.py
 
-No network access, optimization solver, symbolic-algebra package, or plotting
-library is needed. A failure raises an exception and exits nonzero.
+No network access, optimization solver, or plotting library is needed. A failure raises an exception and exits nonzero.
 """
 
 from __future__ import annotations
@@ -20,6 +19,8 @@ import platform
 import numpy as np
 from scipy.linalg import expm
 
+from detuning_certificate import run_certificate
+from detuning_checks import check_detuning
 import exact_formulas as exact
 import lindblad_model as model
 
@@ -291,12 +292,15 @@ def main() -> None:
     require(minimum_eigenvalue(model.breuer_hall_output(state_beta)) < 0.0,
             "The certified finite-beta point is not detected as entangled.")
 
+    detuning = check_detuning(checks, components, component_weight, run_certificate())
+
     result = {
         "schema_version": 1,
-        "scope": "Finite-dimensional numerical checks of the stated analytical results; not interval arithmetic or a capacity-value computation.",
+        "scope": "Finite-dimensional numerical checks and a separate rational certificate for the detuned thermal point.",
         "environment": {"python": platform.python_version(),
                         "numpy": importlib.metadata.version("numpy"),
-                        "scipy": importlib.metadata.version("scipy")},
+                        "scipy": importlib.metadata.version("scipy"),
+                        "sympy": importlib.metadata.version("sympy")},
         "configuration": {"eta_grid": ETA_GRID, "beta_grid": TEMPERATURE_GRID,
                           "absolute_tolerance": TOLERANCE, "times_per_eta": 8},
         "checks": checks.results,
@@ -306,6 +310,7 @@ def main() -> None:
         "small_interference_coefficients": exact.small_eta_coefficients(),
         "thermal_examples": thermal_rows,
         "finite_beta_certificate": certificate,
+        "detuning": detuning,
         "illustrative_distillation_rates": capacity_rows,
     }
     OUTPUT_DIRECTORY.mkdir(parents=True, exist_ok=True)
@@ -321,6 +326,7 @@ def main() -> None:
                       "maximum_absolute_residual": maximum,
                       "certified_finite_beta_ppt_margin": certificate["certified_ppt_margin"],
                       "certified_finite_beta_entanglement_margin": certificate["certified_bh_negative_margin"],
+                      "detuned_thermal_certificate": detuning["detuned_thermal_certificate"],
                       "outputs": ["verification/results/verification.json", "verification/results/thresholds.csv"]},
                      indent=2))
 

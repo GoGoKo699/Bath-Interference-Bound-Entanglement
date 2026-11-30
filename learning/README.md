@@ -8,7 +8,7 @@ The project connects two descriptions of the same physical process. A thermal ma
 
 The educational anchor is **Ángel Rivas and Susana F. Huelga, *Open Quantum Systems: An Introduction*, first edition, SpringerBriefs in Physics (2012)**. The [publisher's page](https://link.springer.com/book/10.1007/978-3-642-23354-8) identifies the edition and chapter structure. The [bridge](RIVAS_HUELGA_BRIDGE.md) gives the verified reading pointers, distinguishes the published book from its author preprint, and translates the source's conventions into the project notation.
 
-Use the relevant source sections as each idea becomes useful. The bridge explains what the book supplies and what is developed here: the matched bath-correlation model, the exact PPT and entanglement-breaking criteria, the constructive separable decomposition, the operational capacity argument and the positive-temperature certificate. The primary research papers remain available through [related work](../references/RELATED_WORK.md) for attribution and proof dependencies.
+Use the relevant source sections as each idea becomes useful. The bridge explains what the book supplies and what is developed here: the matched bath-correlation model, the exact PPT and entanglement-breaking criteria, the constructive separable decomposition, the operational capacity argument, clustered detuning, and the positive-temperature certificates. The primary research papers remain available through [related work](../references/RELATED_WORK.md) for attribution and proof dependencies.
 
 ## The 30-milestone route
 
@@ -22,7 +22,7 @@ Each milestone is an understanding target with a central question, earlier depen
 | Follow the complete project from foundations to synthesis | [Milestones M01–M30](MILESTONES.md), using the bridge and linked proofs alongside them |
 | Check the exact entanglement lifetimes | [Threshold proof](../science/exact_thresholds.md), including the explicit EB construction |
 | Understand the communication consequence | [Operational meaning](../science/operational_meaning.md), including the local filter and adaptive PPT obstruction |
-| Understand temperature and detuning qualifications | [Thermal certificate](../science/thermal_extension.md) and [physical interpretation](../science/interpretation.md) |
+| Separate the exact detuning law from finite-temperature persistence | [Detuning proof](../science/detuning.md), [thermal certificate](../science/thermal_extension.md) and [physical interpretation](../science/interpretation.md) |
 | Reconstruct the finite matrices and figure | [Verification instructions](../verification/README.md) |
 
-The scientific pages are the authoritative statements of the results. The learning route preserves their assumptions: exact all-interference onset formulas hold at infinite temperature, positive-temperature persistence has a separate certificate, and the interference acts between transitions with exactly equal Bohr frequencies.
+The scientific pages are the authoritative statements of the results. The learning route distinguishes the exact infinite-temperature onset laws, their clustered detuning extension and the separate proofs of positive-temperature persistence.

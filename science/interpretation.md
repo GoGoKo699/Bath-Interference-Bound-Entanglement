@@ -1,6 +1,6 @@
 # Physical interpretation and scope
 
-[Scientific entrypoint](README.md) · [Model](model.md) · [Exact thresholds](exact_thresholds.md) · [Operational meaning](operational_meaning.md) · [Thermal extension](thermal_extension.md)
+[Scientific entrypoint](README.md) · [Model](model.md) · [Exact thresholds](exact_thresholds.md) · [Operational meaning](operational_meaning.md) · [Thermal extension](thermal_extension.md) · [Clustered detuning](detuning.md)
 
 ## What the reservoir changes
 
@@ -19,7 +19,7 @@ The Choi state compares the noisy system with an untouched reference. There are 
 - At $`t_P`$, the state becomes PPT. For this family, a fixed local two-level projection proves distillability at every earlier time. Consequently $`t_P`$ is exactly the loss of positive two-way assisted quantum capacity.
 - At $`t_E`$, the Choi state becomes separable. The channel is then a measure-and-prepare channel and destroys entanglement with every reference, irrespective of the input.
 
-For $`\eta>0`$, the state between those times is entangled but cannot be distilled into maximally entangled pairs by local operations and classical communication. The channel can still distribute that bound entanglement by sending half of a locally prepared maximally entangled state. It cannot support a positive asymptotic quantum communication rate, even with unlimited two-way classical communication.
+At zero detuning and $`\eta>0`$, the state between those times is entangled but cannot be distilled into maximally entangled pairs by local operations and classical communication. The channel can still distribute that bound entanglement by sending half of a locally prepared maximally entangled state. It cannot support a positive asymptotic quantum communication rate, even with unlimited two-way classical communication.
 
 These claims use independent, identically implemented channel calls, unentangled initial laboratories, arbitrary local processing and free two-way classical communication. The capacity sign does not give its numerical value before the boundary. It also does not determine the unassisted capacity, secret-key capacity, or possible usefulness when combined with additional nonlocal resources.
 
@@ -53,9 +53,11 @@ The static geometry at $`\eta=1`$ is also known from symplectic channel studies.
 
 The exact threshold equations cover $`\beta=0`$. The [thermal certificate](thermal_extension.md) proves a strict PPT-entangled point at $`\beta=10^{-4}`$ and establishes continuity around that point. This is a genuine positive-inverse-temperature example with a faithful Gibbs state. It is not an exact finite-temperature phase diagram, nor a uniform weak-interference statement at a fixed positive inverse temperature.
 
-The energy levels are nondegenerate; the Bohr frequencies are not all distinct. The parameter $`\eta`$ measures bath distinguishability of pathways with *exactly the same* frequency. It is not a phenomenological instruction to retain rapidly oscillating terms between distinct frequencies in a fully secular master equation.
+The energy levels are nondegenerate; the Bohr frequencies are not all distinct. The parameter $`\eta`$ measures bath distinguishability of pathways in the same reference frequency block. In the original Davies generator those frequencies agree exactly. In the clustered generator a controlled splitting of order the dissipative rate is retained as a slow Hamiltonian.
 
 That distinction matters under detuning. If detuning splits a repeated gap and one subsequently takes the fully secular weak-coupling limit, the cross terms can disappear. Small perturbations of the already specified finite-time generator are covered by a strict-interior norm argument. Those perturbations are different from changing the Hamiltonian and rebuilding a fully secular generator in a singular limiting procedure. A diagonal Lamb shift also needs care: commuting with the system Hamiltonian alone does not guarantee commutation with the coherence-transfer dissipator. The exact formulas use the Hamiltonian and compensation stated in the model.
+
+For the specified $`IZ`$ detuning, coherent precession and bath-induced transfer combine inside the same two-dimensional sectors. At the isolated closures, the transfer returns to zero exactly at the resolved threshold. The population curves and coherence self-damping rates still agree with the curves at nearby detunings that have a strictly PPT-entangled interval. [Detuning proof](detuning.md#closing-and-reopening-the-window)
 
 The construction uses positive bath-correlation matrices with a particular sign pattern. It proves an available equilibrium mechanism, rather than a universal effect of all unresolved transitions. The four-level realization and its mathematical thermal-bath parameters are explicit; a platform-specific reservoir implementation and a claim of minimum possible system dimension are outside the established result.
 

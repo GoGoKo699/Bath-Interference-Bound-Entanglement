@@ -1,6 +1,6 @@
 # Reproducing the finite-dimensional checks
 
-The analytical results are proved in [exact_thresholds.md](../science/exact_thresholds.md), [operational_meaning.md](../science/operational_meaning.md), and [thermal_extension.md](../science/thermal_extension.md). This directory supplies a small independent numerical reconstruction of the physical generator and the concrete channels used in those proofs.
+The analytical results are proved in [exact_thresholds.md](../science/exact_thresholds.md), [operational_meaning.md](../science/operational_meaning.md), [thermal_extension.md](../science/thermal_extension.md), and [detuning.md](../science/detuning.md). This directory supplies a small independent numerical reconstruction of the physical generator and the concrete channels used in those proofs.
 
 ## Run the checks
 
@@ -11,14 +11,14 @@ python -m pip install -r verification/requirements.txt
 python verification/run_all.py
 ```
 
-Only NumPy and SciPy are required. No network access is used by the verification program itself. It needs no optimization solver, symbolic algebra, or plotting library. A failed check raises an exception and exits with a nonzero status.
+The matrix checks use NumPy and SciPy. The detuned thermal certificate uses SymPy for exact rational arithmetic. The verification program runs without network access, a solver, or a plotting library. A failed check raises an exception and exits with a nonzero status.
 
 The command writes:
 
-- [results/verification.json](results/verification.json): parameters, software versions, residuals, commuting triples, thermal certificates, and illustrative distillation rates.
+- [results/verification.json](results/verification.json): parameters, software versions, residuals, commuting triples, thermal certificates, detuning nodes, and illustrative distillation rates.
 - [results/thresholds.csv](results/thresholds.csv): threshold values and EB reconstruction checks.
 
-The checked reference run used Python 3.12.14, NumPy 2.3.5, and SciPy 1.17.0. It passed 34 check families on nine interference values and three inverse temperatures. Its largest absolute residual was approximately $`7.8\times10^{-15}`$, below the declared $`5\times10^{-11}`$ tolerance. Last-digit floating-point differences across supported platforms are expected; the program checks numerical tolerances rather than byte-identical output.
+The checked reference run used Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, and SymPy 1.14.0. It passed 41 check families on nine interference values and three inverse temperatures. Its largest absolute residual was approximately $`7.8\times10^{-15}`$, below the declared $`5\times10^{-11}`$ tolerance. Last-digit floating-point differences across supported platforms are expected; the program checks numerical tolerances rather than byte-identical output.
 
 ## What is independently reconstructed
 
@@ -43,6 +43,7 @@ The checks cover:
 | EB sufficiency | Actual POVMs and normalized prepared states construct all twenty component channels; their convex mixture equals the full physical channel at $`t_E`$ |
 | Operational projection | The local two-qubit block, success probability, normalized state, and partial-transpose eigenvalue agree |
 | Positive-rate protocol | Recurrence and hashing give a positive illustrative rate at sampled pre-threshold times |
+| Clustered detuning | Direct full-channel rephasing and partial-transpose spectra, both signs of four closure detunings, nonzero widths on both sides and reconstruction of the EB channel |
 | Positive inverse temperature | The analytic perturbation margins remain positive at $`\beta=10^{-4}`$ and agree with direct matrix checks |
 
 The EB test is stronger than checking a table of multipliers: each singleton and triple map is built from its measurement projectors and prepared density matrices. Trace preservation, complete positivity, retained Pauli coefficients, mixture weights, and equality with the original channel are checked separately. This catches an incorrect rank-two preparation normalization, which would invalidate the constructive proof.
@@ -80,6 +81,18 @@ Subtracting this perturbation from the zero-$`\beta`$ PPT gap leaves the certifi
 
 The JSON also reports a direct matrix example at $`\beta=0.1`$. It is explicitly labeled a numerical observation and does not enlarge the proved temperature range or establish exact finite-temperature thresholds.
 
+## Detuned-channel and rational thermal checks
+
+[detuning_checks.py](detuning_checks.py) compares the direct matrix exponential with the rephased undetuned channel for 256 reproducibly sampled cases, and checks both signs of each of the first four detuning nodes at two bath-interference values. For four offsets around each tested node, it verifies the reopened window with the direct partial transpose and Breuer–Hall witness. At each later threshold, it reconstructs the EB channel from the existing twenty-component mixture in the rephased basis.
+
+The exact arithmetic component can also be run separately.
+
+```bash
+python verification/detuning_certificate.py
+```
+
+[detuning_certificate.py](detuning_certificate.py) uses rational Taylor polynomials for the thermal rates and matrix exponential at $`(\beta,\eta,\delta,t)=(0.1,1,1,0.1895)`$. The rational calculations include a rigorous superoperator error bound below $`2.105\times10^{-9}`$, all shifted principal minors needed for the PPT margin, and the Breuer–Hall expectation. The resulting certified margins are $`\lambda_{\min}(J^\Gamma)\gt0.00399999`$ and witness expectation below $`-0.00378`$. The main suite cross-checks both against floating-point matrices constructed from the Pauli couplings. See the [certificate derivation](../science/detuning.md#a-strict-positive-temperature-point).
+
 ## Regenerate the figure
 
 Plotting is optional and adds only Matplotlib:
@@ -95,9 +108,9 @@ Run the verification command first. The plot script requires its passing results
 
 ## Limits of these checks
 
-Finite samples do not prove a statement for every $`\eta`$, every time, or every temperature. Those quantifiers follow from the analytical identities, convex decomposition, monotonicity arguments, and perturbation inequalities in the scientific pages. The program uses ordinary double-precision linear algebra, not interval arithmetic or a formal proof assistant.
+Finite samples do not prove a statement for every $`\eta`$, every time, or every temperature. Those quantifiers follow from the analytical identities, convex decomposition, monotonicity arguments, and perturbation inequalities in the scientific pages. The matrix comparison uses double precision. The detuned positive-temperature certificate instead combines exact rational calculations with an analytical Taylor remainder.
 
-The illustrative distillation rates certify positivity in the sampled pre-PPT regime; they are not capacity values or optimized lower bounds. The suite does not claim generic Hamiltonian-detuning robustness, a fixed-positive-temperature law for every interference value, an unassisted capacity formula, or a minimal reservoir implementation. These remain separate scientific questions.
+The illustrative distillation rates certify positivity in the sampled pre-PPT regime; they are not capacity values or optimized lower bounds. The detuning checks follow the specified diagonal splitting in the clustered model. Exact thermal threshold curves, unassisted capacity and minimal reservoir implementation remain outside the calculations. These remain separate scientific questions.
 
 ## Inspect the hosted mathematics
 

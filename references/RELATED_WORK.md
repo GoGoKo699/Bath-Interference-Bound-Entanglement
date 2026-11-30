@@ -1,6 +1,6 @@
 # Related work and attribution
 
-This project studies how interference between equal-frequency transition paths changes the entanglement lifetimes of an equilibrium quantum channel. Its object is the normalized reference–system Choi state of a four-level Davies semigroup. The comparison holds the **entire classical population generator** fixed while changing the off-diagonal entries of two bath correlation matrices. All bibliographic keys below are defined in [references.bib](references.bib). Source versions were checked on 4 November 2026.
+This project studies how interference between equal-frequency transition paths changes the entanglement lifetimes of an equilibrium quantum channel. Its object is the normalized reference–system Choi state of a four-level Davies semigroup. The comparison holds the **entire classical population generator** fixed while changing the off-diagonal entries of two bath correlation matrices. All bibliographic keys below are defined in [references.bib](references.bib). The original source versions were checked on 4 November 2026. The detuning comparison was added on 30 November 2026.
 
 ## The contribution being distinguished
 
@@ -46,6 +46,12 @@ J_{i\leftarrow j}=\sqrt{q_{ij}}\,|i\rangle\langle j|,
 together with a diagonal Hamiltonian, real Hermitian diagonal noise, and faithful classical detailed balance. In that class, PPT and entanglement-breaking thresholds coincide. Its current-driven construction separates the thresholds by departing from classical detailed balance. The limitations explicitly exclude generic Davies generators with unresolved equal-frequency transitions that transfer coherence between transition operators.
 
 The present family enters precisely that excluded class when $`\eta>0`$. It retains quantum detailed balance while introducing bath correlations within repeated-frequency blocks. The resolved endpoint $`\eta=0`$ is consistent with the earlier equality theorem. There is no contradiction: the hypotheses differ. Here the full classical generator is independent of $`\eta`$, so stationary currents and all population trajectories are identical across the comparison. The mechanism for the gap is coherence transfer caused by bath-path interference, rather than stationary classical irreversibility. The relation to this predecessor is part of the scientific attribution, not merely a bibliographic similarity.
+
+## Clustered weak coupling and the detuning result
+
+[Anton Trushechkin, *Unified Gorini–Kossakowski–Lindblad–Sudarshan quantum master equation beyond the secular approximation*](https://doi.org/10.1103/PhysRevA.103.062226), Phys. Rev. A **103**, 062226 (2021), `trushechkin2021unified`, derives a master equation for clusters of Bohr frequencies split on the dissipative scale. Eqs. (9)–(15) and Appendix A of the [author preprint](https://arxiv.org/pdf/2103.12042v3) give the reference-frequency dissipator, retained slow Hamiltonian and stationary reference Gibbs state. These results supply the effective-generator framework.
+
+The [detuning calculation](../science/detuning.md) applies that framework to the specified $`IZ`$ splitting and the two correlated bath blocks. At infinite temperature, explicit rephasing maps each time slice to the established zero-detuning family. This gives exact detunings where both thresholds agree and identifies nearby detunings with a strict interval. The resolved-jump comparison inside [Current-Induced Bound Entanglement](https://github.com/GoGoKo699/Current-Induced-Bound-Entanglement/blob/7859be5a543878ee31191ff80dc4b344b0405dac/science/reversible_proof.md) excludes transfer at the generator level. Here the transfer is present in the generator and can vanish at the threshold after finite evolution. A rational certificate separately establishes a strict detuned example at positive temperature.
 
 ## Noise-induced bound entanglement and eventual channel behavior
 

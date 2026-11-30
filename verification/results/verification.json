@@ -1,10 +1,11 @@
 {
   "schema_version": 1,
-  "scope": "Finite-dimensional numerical checks of the stated analytical results; not interval arithmetic or a capacity-value computation.",
+  "scope": "Finite-dimensional numerical checks and a separate rational certificate for the detuned thermal point.",
   "environment": {
     "python": "3.12.14",
     "numpy": "2.3.5",
-    "scipy": "1.17.0"
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
   },
   "configuration": {
     "eta_grid": [
@@ -230,6 +231,48 @@
       "tolerance": 5e-11,
       "evaluations": 1,
       "passed": true
+    },
+    "detuning_effective_interference_range": {
+      "max_error": 0.0,
+      "tolerance": 5e-11,
+      "evaluations": 400,
+      "passed": true
+    },
+    "detuning_full_channel_rephasing": {
+      "max_error": 1.2123818431320796e-15,
+      "tolerance": 5e-11,
+      "evaluations": 400,
+      "passed": true
+    },
+    "detuning_ppt_spectrum": {
+      "max_error": 2.6107588313450947e-16,
+      "tolerance": 5e-11,
+      "evaluations": 400,
+      "passed": true
+    },
+    "detuning_exact_closure_times": {
+      "max_error": 1.942890293094024e-16,
+      "tolerance": 5e-11,
+      "evaluations": 16,
+      "passed": true
+    },
+    "detuning_eb_reconstruction": {
+      "max_error": 4.32986979796131e-15,
+      "tolerance": 5e-11,
+      "evaluations": 64,
+      "passed": true
+    },
+    "detuning_fixed_population_map": {
+      "max_error": 0.0,
+      "tolerance": 5e-11,
+      "evaluations": 27,
+      "passed": true
+    },
+    "detuning_gibbs_stationarity": {
+      "max_error": 2.220446049250313e-16,
+      "tolerance": 5e-11,
+      "evaluations": 27,
+      "passed": true
     }
   },
   "commuting_triples": [
@@ -436,6 +479,205 @@
     "certified_ppt_margin": 0.0016585968598536362,
     "certified_bh_negative_margin": 0.011365193719707272,
     "observed_choi_trace_norm_difference": 0.00026897976021705156
+  },
+  "detuning": {
+    "seed": 1087,
+    "random_channel_cases": 256,
+    "closure_nodes": [
+      {
+        "eta": 0.25,
+        "node": 1,
+        "detuning": -9.316635068386075,
+        "reopened_widths": [
+          7.280629584593967e-05,
+          7.362129251786698e-07,
+          6.810145059266137e-07,
+          6.879503669385278e-05
+        ]
+      },
+      {
+        "eta": 0.25,
+        "node": 1,
+        "detuning": 9.316635068386075,
+        "reopened_widths": [
+          6.879503669385278e-05,
+          6.810145059266137e-07,
+          7.362129251786698e-07,
+          7.280629584593967e-05
+        ]
+      },
+      {
+        "eta": 0.25,
+        "node": 2,
+        "detuning": -18.628238134346596,
+        "reopened_widths": [
+          3.659411738793361e-05,
+          3.680274689998875e-07,
+          3.403976670535158e-07,
+          3.420921953145584e-05
+        ]
+      },
+      {
+        "eta": 0.25,
+        "node": 2,
+        "detuning": 18.628238134346596,
+        "reopened_widths": [
+          3.420921953145584e-05,
+          3.403976670535158e-07,
+          3.680274689998875e-07,
+          3.659411738793361e-05
+        ]
+      },
+      {
+        "eta": 0.25,
+        "node": 3,
+        "detuning": -27.940959199306867,
+        "reopened_widths": [
+          2.4439766666634055e-05,
+          2.453439036098626e-07,
+          2.2691651038742044e-07,
+          2.2765537583652184e-05
+        ]
+      },
+      {
+        "eta": 0.25,
+        "node": 3,
+        "detuning": 27.940959199306867,
+        "reopened_widths": [
+          2.2765537583652184e-05,
+          2.2691651038742044e-07,
+          2.453439036098626e-07,
+          2.4439766666634055e-05
+        ]
+      },
+      {
+        "eta": 0.25,
+        "node": 4,
+        "detuning": -37.253959842675776,
+        "reopened_widths": [
+          1.8346387712725454e-05,
+          1.8400640480753516e-07,
+          1.7018293507753413e-07,
+          1.7059095221955145e-05
+        ]
+      },
+      {
+        "eta": 0.25,
+        "node": 4,
+        "detuning": 37.253959842675776,
+        "reopened_widths": [
+          1.7059095221955145e-05,
+          1.7018293507753413e-07,
+          1.8400640480753516e-07,
+          1.8346387712725454e-05
+        ]
+      },
+      {
+        "eta": 1.0,
+        "node": 1,
+        "detuning": -9.366813171910776,
+        "reopened_widths": [
+          0.000333138449749637,
+          3.371803281054797e-06,
+          2.4611671220475806e-06,
+          0.00024829960889583
+        ]
+      },
+      {
+        "eta": 1.0,
+        "node": 1,
+        "detuning": 9.366813171910776,
+        "reopened_widths": [
+          0.00024829960889583,
+          2.4611671220475806e-06,
+          3.371803281054797e-06,
+          0.000333138449749637
+        ]
+      },
+      {
+        "eta": 1.0,
+        "node": 2,
+        "detuning": -18.65338457197312,
+        "reopened_widths": [
+          0.00016684793353388683,
+          1.6787813149066189e-06,
+          1.2252569035753336e-06,
+          0.00012305400923004473
+        ]
+      },
+      {
+        "eta": 1.0,
+        "node": 2,
+        "detuning": 18.65338457197312,
+        "reopened_widths": [
+          0.00012305400923004473,
+          1.2252569035753336e-06,
+          1.6787813149066189e-06,
+          0.00016684793353388683
+        ]
+      },
+      {
+        "eta": 1.0,
+        "node": 3,
+        "detuning": -27.95773061207456,
+        "reopened_widths": [
+          0.00011136217194393505,
+          1.118315817699722e-06,
+          8.161733897893431e-07,
+          8.184785605488964e-05
+        ]
+      },
+      {
+        "eta": 1.0,
+        "node": 3,
+        "detuning": 27.95773061207456,
+        "reopened_widths": [
+          8.184785605488964e-05,
+          8.161733897893431e-07,
+          1.118315817699722e-06,
+          0.00011136217194393505
+        ]
+      },
+      {
+        "eta": 1.0,
+        "node": 4,
+        "detuning": -37.2665402735443,
+        "reopened_widths": [
+          8.358035601366276e-05,
+          8.385103650310199e-07,
+          6.119541560156705e-07,
+          6.132298953739901e-05
+        ]
+      },
+      {
+        "eta": 1.0,
+        "node": 4,
+        "detuning": 37.2665402735443,
+        "reopened_widths": [
+          6.132298953739901e-05,
+          6.119541560156705e-07,
+          8.385103650310199e-07,
+          8.358035601366276e-05
+        ]
+      }
+    ],
+    "reopening_offsets": [
+      -0.1,
+      -0.001,
+      0.001,
+      0.1
+    ],
+    "detuned_thermal_certificate": {
+      "beta": 0.1,
+      "eta": 1.0,
+      "delta": 1.0,
+      "time": 0.1895,
+      "superoperator_error_upper_bound": 2.105e-09,
+      "certified_ppt_lower_bound": 0.00399999,
+      "certified_witness_upper_bound": -0.00378
+    },
+    "observed_ppt_minimum": 0.004848026704572561,
+    "observed_witness_expectation": -0.0037845911376624825
   },
   "illustrative_distillation_rates": [
     {

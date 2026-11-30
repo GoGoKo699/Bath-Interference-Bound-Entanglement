@@ -2,9 +2,9 @@
 
 **Can an equilibrium bath erase quantum communication before it erases every possible input–reference entanglement, while leaving population relaxation unchanged?** This project gives an explicit four-level Davies model in which interference between equal-frequency transition pathways does exactly that.
 
-The bath-interference parameter $`0\le\eta\le1`$ changes coherence transfer while preserving the entire classical population generator and every bare coherence self-damping coefficient. The Hamiltonian has distinct energy levels and repeated Bohr frequencies. Every generator obeys quantum detailed balance with a faithful Gibbs state; no driving or stationary population current is required.
+The bath-interference parameter $`0\le\eta\le1`$ changes coherence transfer while preserving the entire classical population generator and every bare coherence self-damping coefficient. The Hamiltonian has distinct energy levels and repeated Bohr frequencies. The dissipator obeys quantum detailed balance with a faithful Gibbs state and gives zero stationary population currents.
 
-## Exact entanglement lifetimes
+## Exact entanglement lifetimes at zero detuning
 
 At infinite temperature, define
 
@@ -54,6 +54,12 @@ t_* = \frac14\log\frac{25}{12},
 
 an analytical norm bound certifies a strictly PPT, non-entanglement-breaking channel. The proof uses exact rational spectral margins and establishes a neighborhood of admissible generators and times. It does not assume that the infinite-temperature threshold formulas remain exact at finite temperature. See [the thermal extension](science/thermal_extension.md).
 
+## Detuning that splits the frequency pairs
+
+When the splitting is comparable to the dissipative rate, the clustered weak-coupling generator keeps the bath cross terms and evolves the split coherences under an additional diagonal Hamiltonian. Population dynamics remain fixed. At infinite temperature, the exact PPT-entangled interval closes at discrete detunings and reopens between them. A time-dependent effective interference parameter gives both boundaries by reducing the detuned channel to the zero-detuning channel up to local unitaries. With maximal bath interference, the first closure occurs at $`|\delta|\approx9.3668`$ in the dimensionless convention of [the detuning proof](science/detuning.md).
+
+The same proof page gives a separate rational certificate at $`\beta=0.1`$, $`\eta=\delta=1`$, and $`t=0.1895`$. At that point the minimum eigenvalue of the Choi partial transpose exceeds $`0.00399999`$, and the Breuer–Hall witness expectation is below $`-0.00378`$.
+
 ## Read the science
 
 Start with the [scientific overview and definitions](science/README.md), then follow the model, threshold proof and operational interpretation.
@@ -64,7 +70,8 @@ Start with the [scientific overview and definitions](science/README.md), then fo
 | Why are both threshold times exact? | [PPT spectrum and constructive EB proof](science/exact_thresholds.md) |
 | Why is the earlier boundary exactly the loss of positive two-way quantum capacity? | [Local filtering and adaptive PPT obstruction](science/operational_meaning.md) |
 | Does the mechanism survive away from infinite temperature? | [Rigorous thermal certificate](science/thermal_extension.md) |
-| What do repeated gaps, detuning and the comparison with resolved jumps mean physically? | [Interpretation and scope](science/interpretation.md) |
+| When does detuning close the PPT-entangled interval? | [Clustered generator, exact closure law and finite-temperature certificate](science/detuning.md) |
+| What do repeated gaps and the comparison with resolved jumps mean physically? | [Interpretation and scope](science/interpretation.md) |
 | Which ingredients and nearby phenomena were already known? | [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib) |
 | How can the finite calculations be reproduced? | [Verification](verification/README.md) |
 
@@ -74,7 +81,7 @@ The [LLM reading guide](llms.txt) maps scientific questions to these files. Know
 
 The educational anchor is **Ángel Rivas and Susana F. Huelga, *Open Quantum Systems: An Introduction*, first edition (2012)**. The [Rivas–Huelga bridge](learning/RIVAS_HUELGA_BRIDGE.md) maps its treatment of dynamical maps, Markov generators and thermal frequency blocks to this model. It translates the notation and supplies the route from reservoir dynamics to the Choi-state, positive-map and communication arguments used here.
 
-The [30-milestone map](learning/MILESTONES.md) develops **14 background/preliminaries milestones** followed by **16 narrative/innovation milestones**. The first phase joins the open-system and referenced-channel viewpoints; the second follows the bath mechanism through the exact boundaries, operational meaning and thermal continuation. Each milestone gives its question, understanding target, earlier dependencies, conceptual connection and source pointers.
+The [30-milestone map](learning/MILESTONES.md) develops **14 background/preliminaries milestones** followed by **16 narrative/innovation milestones**. The first phase joins the open-system and referenced-channel viewpoints; the second follows the bath mechanism through the exact boundaries, operational meaning, thermal continuation and clustered detuning. Each milestone gives its question, understanding target, earlier dependencies, conceptual connection and source pointers.
 
 The [learning entrypoint](learning/README.md) connects the bridge, milestone map and specialist proofs. The book's published chapter numbers and the corrected author preprint's section numbers differ; the bridge identifies which source each pointer uses.
 
@@ -87,11 +94,11 @@ python3 -m pip install -r verification/requirements.txt
 python3 verification/run_all.py
 ```
 
-The suite constructs the Lindblad superoperator directly from its matrix jumps and compares it with the analytical Pauli solution. It checks thermal stationarity and detailed balance, population matching, Choi and partial-transpose spectra, the EB decomposition, the two-qubit filtering certificate and the finite-temperature example. The [verification instructions](verification/README.md) distinguish these finite checks from the general analytical proofs and document the plot.
+The suite constructs the Lindblad superoperator directly from its matrix jumps and compares it with the analytical Pauli solution. It checks thermal stationarity and detailed balance, population matching, Choi and partial-transpose spectra, the EB decomposition and the two-qubit filtering certificate. The detuning checks reconstruct the full channel and verify the separate rational thermal certificate. The [verification instructions](verification/README.md) distinguish these finite checks from the general analytical proofs and document the plot.
 
 ## Scope
 
-The exact all-interference formulas hold at infinite temperature; positive-temperature persistence has a separate rigorous certificate. The bath cross-correlations have a specified sign pattern and join exactly equal-frequency transitions. Arbitrary Hamiltonian detuning followed by a new fully secular limit is not a small perturbation of that construction. The result identifies the sign of two-way quantum capacity, not its value or the unassisted capacity. The current model is a mathematical thermal-reservoir realization; no platform-specific implementation or minimum-dimension claim is assumed.
+The exact threshold formulas hold at infinite temperature. The detuning law uses a specified diagonal splitting on the dissipative scale and a clustered generator with the stated Lamb-shift convention. The two positive-temperature certificates establish strict interior points. Holding a physical splitting fixed through the fully secular limit resolves the transitions and gives a different generator. The result identifies the sign of two-way quantum capacity, not its value or the unassisted capacity. The current model is a mathematical thermal-reservoir realization; no platform-specific implementation or minimum-dimension claim is assumed.
 
 ## Purpose and contact
 

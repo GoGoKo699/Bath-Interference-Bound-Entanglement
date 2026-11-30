@@ -68,7 +68,7 @@
     },
     {
       "path": "references/RELATED_WORK.md",
-      "index": 17,
+      "index": 18,
       "source_sha256": "34344458e8e4d82fc7a2ce37784e99a84be98ce39cc426aa161db4dfc0c7e0a2",
       "expected_text": "B(X)=tr(X)I−X−VXTV†,VT=−V,"
     },
@@ -77,6 +77,33 @@
       "index": 5,
       "source_sha256": "2b9340c69b30d05c47bcee0a9cddc526bd61e607120ca3991e53c97159e224bd",
       "expected_text": "Jβ,η,t=(id4⊗Φβ,η,t)(|Ω4⟩⟨Ω4|),|Ω4⟩=12∑j=03|j,j⟩."
+    },
+    {
+      "path": "science/detuning.md",
+      "index": 39,
+      "source_sha256": "8b8ae86dd1a9d6fb9b13bdcb899ceb69a02aab40602ba1173a4e11c35295a9d2",
+      "required_text": [
+        "e−8t+4e−10tcosha(t)≤1",
+        "e−8t+4e−10tea(t)≤1"
+      ]
+    },
+    {
+      "path": "science/detuning.md",
+      "index": 50,
+      "source_sha256": "44fce7dbd85d421110a0d1e1b329832a7a6f93dbd2ce6a11d61b4892a6dfdd03",
+      "required_text": [
+        "δ=±",
+        "j=1,2,3,"
+      ]
+    },
+    {
+      "path": "science/detuning.md",
+      "index": 68,
+      "source_sha256": "7324fdf0e0dcb80d9daa37bb64e4823492e9f6c83fde3fc2d08186e6f9ff2489",
+      "required_text": [
+        ">0.00399999",
+        "<−0.00378"
+      ]
     },
     {
       "path": "science/exact_thresholds.md",

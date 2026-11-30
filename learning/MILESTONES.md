@@ -347,17 +347,17 @@ Each milestone records a central question, an understanding target, earlier-ID d
 
 **Sources.** **Anchor:** [RH §§1.2–1.3 and §5.2.8](RIVAS_HUELGA_BRIDGE.md#reading-route) give dynamical and thermal context; the diamond-norm certificate is supplied by the repository. **Project:** [The strict reference point](../science/thermal_extension.md#a-strict-reference-point), [generator-to-channel and witness bounds](../science/thermal_extension.md#passing-from-generators-to-channels-and-witnesses), [the rational certificate](../science/thermal_extension.md#an-entirely-explicit-positive-inverse-temperature), and [thermal scope](../science/thermal_extension.md#scope-of-the-thermal-result).
 
-### M28 — Identify which physical perturbations preserve the comparison
+### M28 — Close and reopen the entanglement window by detuning
 
-**Central question.** Which changes are small perturbations of this model, and which rebuild a different effective dynamics?
+**Central question.** When can a frequency splitting close the interval even while the bath still transfers coherences?
 
-**Understanding target.** Distinguish changing admissible rates at fixed repeated gaps from splitting the gaps and taking a new fully secular weak-coupling limit. Explain the order-of-limits issue and why an arbitrary diagonal Lamb shift is not automatically a harmless output unitary. Preserve the distinction between the specified KMS-compatible mathematical family and an unchanged microscopic bath or a platform-specific implementation.
+**Understanding target.** Explain why the dissipative-scale splitting retains the paired bath blocks. Follow the local rephasing that reduces the detuned channel to the undetuned proof and show why both boundaries coincide exactly when the transfer vanishes at the resolved threshold. Distinguish that exact infinite-temperature statement from the rational positive-temperature certificate and the fully secular limit.
 
-**Dependencies and story role.** Earlier IDs: M05, M06, M08, M15, M16, M17, M27. Places the exact and thermal results within their physical domain of validity.
+**Dependencies and story role.** Earlier IDs: M05, M06, M08, M15, M16, M17, M18, M19, M22, M23, M27. Reuses the undetuned classification and applies it to a specified slow coherent perturbation.
 
-**Conceptual connection.** The control parameter describes equal-frequency pathway information; it does not license keeping arbitrary nonsecular terms or asserting robustness under a singular change in the generator construction.
+**Conceptual connection.** The bath fixes the population dynamics. The coherent phase accumulated inside the transfer block controls whether that transfer survives at the threshold.
 
-**Sources.** **Anchor:** [RH §§5.2.3, 5.2.6, and 5.2.8](RIVAS_HUELGA_BRIDGE.md#reading-route), for the weak-coupling limit, secular scope, and thermal state. **Project:** [Hamiltonian scope](../science/model.md#the-hamiltonian-part), [detuning and secular order](../science/model.md#detuning-and-the-secular-order-of-limits), [admissible neighborhoods](../science/thermal_extension.md#open-neighborhoods-in-time-and-admissible-rates), and [physical scope](RIVAS_HUELGA_BRIDGE.md#physical-scope).
+**Sources.** **Anchor:** [RH §§5.2.3, 5.2.6, and 5.2.8](RIVAS_HUELGA_BRIDGE.md#reading-route), for the weak-coupling limit, secular scope, and thermal state. **Project:** [Clustered detuning and exact threshold reduction](../science/detuning.md), [the two weak-coupling limits](../science/model.md#detuning-and-the-secular-order-of-limits), and [physical scope](RIVAS_HUELGA_BRIDGE.md#physical-scope).
 
 ### M29 — Identify the contribution and the evidence supporting it
 
@@ -375,10 +375,10 @@ Each milestone records a central question, an understanding target, earlier-ID d
 
 **Central question.** What does the complete project establish about how equilibrium noise removes quantum functionality?
 
-**Understanding target.** Give a connected account from bath pathway indistinguishability to coherence transfer, the exact PPT and EB thresholds, and the three duration regimes of the channel. Explain why identical population dynamics, identical bare coherence self-damping, detailed balance, and a common infinite-temperature spectral gap coexist with a bound-entangled interval. Include the constructive proof of the later boundary, the matching operational bounds at the earlier one, and the separately scoped positive-temperature persistence.
+**Understanding target.** Give a connected account from bath pathway indistinguishability to coherence transfer, the exact PPT and EB thresholds, and the three duration regimes of the channel. Explain why identical population dynamics, identical bare coherence self-damping, detailed balance, and a common infinite-temperature spectral gap coexist with a bound-entangled interval. Include the construction at the later boundary and the matching operational bounds at the earlier one. Explain how detuning closes or reopens the interval while leaving the population process fixed. State the scope of the separate positive-temperature certificates.
 
 **Dependencies and story role.** Earlier IDs: M14, M16, M17, M18, M22, M23, M26, M27, M28, M29. Integrates the narrative into the project's full physical and mathematical conclusion.
 
 **Conceptual connection.** Thermal relaxation, loss of distillable entanglement, and a measure-and-prepare description are distinct properties whose relation depends on how the bath combines equal-frequency transition pathways.
 
-**Sources.** **Anchor:** [The RH reading route and bridge](RIVAS_HUELGA_BRIDGE.md#reading-route) supply the open-systems foundation; the synthesis uses the project's complete argument. **Project:** [Scientific overview](../science/README.md), [exact thresholds](../science/exact_thresholds.md), [operational meaning](../science/operational_meaning.md), [thermal persistence](../science/thermal_extension.md), and [interpretation and scope](../science/interpretation.md).
+**Sources.** **Anchor:** [The RH reading route and bridge](RIVAS_HUELGA_BRIDGE.md#reading-route) supply the open-systems foundation; the synthesis uses the project's complete argument. **Project:** [Scientific overview](../science/README.md), [exact thresholds](../science/exact_thresholds.md), [operational meaning](../science/operational_meaning.md), [thermal persistence](../science/thermal_extension.md), [clustered detuning](../science/detuning.md), and [interpretation and scope](../science/interpretation.md).

@@ -207,13 +207,17 @@ Their equality times are $`t_P`$ and $`t_E`$. The full-interpolation proof is su
 
 [Thermal extension](../science/thermal_extension.md) starts from strict PPT and witness margins, bounds the channel change, and certifies a point at $`\beta=10^{-4}`$ by rational inequalities. This establishes persistence; it does not supply exact finite-temperature thresholds.
 
-Together these steps show why an unchanged population generator need not fix the lifetime of channel entanglement. For every $`\eta>0`$ at $`\beta=0`$, $`t_P\lt t_E`$: throughout $`[t_P,t_E)`$ the channel has zero two-way assisted quantum capacity but an entangled Choi state. The [weak-interference law](../science/exact_thresholds.md#5-threshold-ordering-and-weak-interference-behavior) determines how that interval opens.
+### 7. Split the paired frequencies on the dissipative scale
+
+The anchor's weak-coupling and secular calculations help distinguish the clustered and resolved limits. The later clustered construction retains the reference-frequency bath blocks and includes $`\delta IZ`$ in the slow Hamiltonian. It keeps the population dynamics fixed. At infinite temperature the two-dimensional transfer block lets us calculate the effective interference and derive exact closures and reopenings. A separate rational calculation proves a detuned PPT-entangled point at positive temperature. [Detuning proof](../science/detuning.md) · [Clustered weak-coupling attribution](../references/RELATED_WORK.md#clustered-weak-coupling-and-the-detuning-result)
+
+Together these steps show why an unchanged population generator need not fix the lifetime of channel entanglement. At zero detuning, for every $`\eta>0`$ at $`\beta=0`$, $`t_P\lt t_E`$: throughout $`[t_P,t_E)`$ the channel has zero two-way assisted quantum capacity but an entangled Choi state. The [weak-interference law](../science/exact_thresholds.md#5-threshold-ordering-and-weak-interference-behavior) determines how that interval opens.
 
 ## Physical scope
 
 The bridge uses the same assumptions as the scientific pages:
 
-- **Exact repeated gaps.** The four energy levels are distinct, but some transitions share a Bohr frequency. Their cross terms survive secularization because their frequencies agree. Splitting those gaps before taking the fully secular limit is a different model-building operation.
+- **Reference frequency clusters.** The four levels are distinct. Some transitions share a reference Bohr frequency, so their cross terms survive secularization with respect to the reference Hamiltonian. The clustered extension retains these terms when the splitting and dissipative rate have the same weak-coupling order.
 - **Specified equilibrium generators.** The KMS factors define a valid thermal family. Varying $`\beta`$ is not claimed to change only the temperature of one fixed microscopic bath with unchanged couplings and spectral density. A platform-specific bath implementation is not provided.
 - **Fixed Hamiltonian treatment.** Additional Lamb shifts require the commutation, compensation or perturbation conditions stated in the model. Commuting with the bare Hamiltonian alone is insufficient.
 - **Precisely matched observables.** Population dynamics and matrix-unit self-damping are fixed. Full coherence eigenmodes are not. At infinite temperature the dissipative spectral gap is also fixed, but the full Liouvillian spectrum changes.

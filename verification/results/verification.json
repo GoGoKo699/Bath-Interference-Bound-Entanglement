@@ -273,6 +273,60 @@
       "tolerance": 5e-11,
       "evaluations": 27,
       "passed": true
+    },
+    "thermal_critical_ray_convergence": {
+      "max_error": 0.00564767542163247,
+      "tolerance": 0.006,
+      "evaluations": 4,
+      "passed": true
+    },
+    "thermal_first_ppt_eigenvalue": {
+      "max_error": 1.8466007603846607e-16,
+      "tolerance": 5e-11,
+      "evaluations": 12,
+      "passed": true
+    },
+    "thermal_first_ppt_kernel": {
+      "max_error": 2.220446049250313e-16,
+      "tolerance": 5e-11,
+      "evaluations": 12,
+      "passed": true
+    },
+    "thermal_plucker_linear_functional": {
+      "max_error": 8.673617379884035e-19,
+      "tolerance": 5e-11,
+      "evaluations": 12,
+      "passed": true
+    },
+    "thermal_a_excess_allocation": {
+      "max_error": 0.0,
+      "tolerance": 5e-11,
+      "evaluations": 24,
+      "passed": true
+    },
+    "thermal_pair_allocation": {
+      "max_error": 3.2512512647409064e-17,
+      "tolerance": 5e-11,
+      "evaluations": 24,
+      "passed": true
+    },
+    "thermal_residual_diagonal": {
+      "max_error": 1.6261338521388058e-17,
+      "tolerance": 5e-11,
+      "evaluations": 24,
+      "passed": true
+    },
+    "thermal_residual_nonnegative": {
+      "max_error": 3.0531133177191805e-16,
+      "tolerance": 5e-11,
+      "evaluations": 24,
+      "passed": true
+    },
+    "thermal_width_ray_convergence": {
+      "max_error": 3.282295321770768e-05,
+      "tolerance": 0.001,
+      "evaluations": 16,
+      "passed": true
     }
   },
   "commuting_triples": [
@@ -678,6 +732,129 @@
     },
     "observed_ppt_minimum": 0.004848026704572561,
     "observed_witness_expectation": -0.0037845911376624825
+  },
+  "weak_interference_thermal_thresholds": {
+    "critical_ray_slope": 0.6705207613598531,
+    "boundary": [
+      {
+        "eta": 0.01,
+        "beta_c": 0.006648730859382206,
+        "beta_c_over_eta": 0.6648730859382206
+      },
+      {
+        "eta": 0.001,
+        "beta_c": 0.0006699537946340451,
+        "beta_c_over_eta": 0.6699537946340451
+      },
+      {
+        "eta": 0.0001,
+        "beta_c": 6.70464042837143e-05,
+        "beta_c_over_eta": 0.670464042837143
+      },
+      {
+        "eta": 1e-05,
+        "beta_c": 6.7051508944535545e-06,
+        "beta_c_over_eta": 0.6705150894453554
+      }
+    ],
+    "widths": [
+      {
+        "eta": 0.01,
+        "beta_over_eta": 0.0,
+        "width_over_eta": 0.026353551883034898,
+        "predicted_limit": 0.026348523788833077
+      },
+      {
+        "eta": 0.01,
+        "beta_over_eta": 0.3,
+        "width_over_eta": 0.007664827129510998,
+        "predicted_limit": 0.007695587784391495
+      },
+      {
+        "eta": 0.01,
+        "beta_over_eta": 0.6,
+        "width_over_eta": 0.0002420536898167791,
+        "predicted_limit": 0.0002748766430344868
+      },
+      {
+        "eta": 0.01,
+        "beta_over_eta": 0.9,
+        "width_over_eta": 0.0,
+        "predicted_limit": 0.0
+      },
+      {
+        "eta": 0.001,
+        "beta_over_eta": 0.0,
+        "width_over_eta": 0.026349017768656502,
+        "predicted_limit": 0.026348523788833077
+      },
+      {
+        "eta": 0.001,
+        "beta_over_eta": 0.3,
+        "width_over_eta": 0.0076925359628610135,
+        "predicted_limit": 0.007695587784391495
+      },
+      {
+        "eta": 0.001,
+        "beta_over_eta": 0.6,
+        "width_over_eta": 0.0002715478889525613,
+        "predicted_limit": 0.0002748766430344868
+      },
+      {
+        "eta": 0.001,
+        "beta_over_eta": 0.9,
+        "width_over_eta": 0.0,
+        "predicted_limit": 0.0
+      },
+      {
+        "eta": 0.0001,
+        "beta_over_eta": 0.0,
+        "width_over_eta": 0.026348573098078365,
+        "predicted_limit": 0.026348523788833077
+      },
+      {
+        "eta": 0.0001,
+        "beta_over_eta": 0.3,
+        "width_over_eta": 0.00769528284455534,
+        "predicted_limit": 0.007695587784391495
+      },
+      {
+        "eta": 0.0001,
+        "beta_over_eta": 0.6,
+        "width_over_eta": 0.00027454332557352856,
+        "predicted_limit": 0.0002748766430344868
+      },
+      {
+        "eta": 0.0001,
+        "beta_over_eta": 0.9,
+        "width_over_eta": 0.0,
+        "predicted_limit": 0.0
+      },
+      {
+        "eta": 1e-05,
+        "beta_over_eta": 0.0,
+        "width_over_eta": 0.02634852872551718,
+        "predicted_limit": 0.026348523788833077
+      },
+      {
+        "eta": 1e-05,
+        "beta_over_eta": 0.3,
+        "width_over_eta": 0.007695557308062816,
+        "predicted_limit": 0.007695587784391495
+      },
+      {
+        "eta": 1e-05,
+        "beta_over_eta": 0.6,
+        "width_over_eta": 0.00027484329534477325,
+        "predicted_limit": 0.0002748766430344868
+      },
+      {
+        "eta": 1e-05,
+        "beta_over_eta": 0.9,
+        "width_over_eta": 0.0,
+        "predicted_limit": 0.0
+      }
+    ]
   },
   "illustrative_distillation_rates": [
     {

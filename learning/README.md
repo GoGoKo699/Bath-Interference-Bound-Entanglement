@@ -22,6 +22,7 @@ Each milestone is an understanding target with a central question, earlier depen
 | Follow the complete project from foundations to synthesis | [Milestones M01–M30](MILESTONES.md), using the bridge and linked proofs alongside them |
 | Check the exact entanglement lifetimes | [Threshold proof](../science/exact_thresholds.md), including the explicit EB construction |
 | Understand the communication consequence | [Operational meaning](../science/operational_meaning.md), including the local filter and adaptive PPT obstruction |
+| Find when weak interference stops separating the thermal onsets | [Local thermal thresholds](../science/thermal_thresholds.md) and [milestone M27](MILESTONES.md#m27--find-the-local-thermal-boundary) |
 | Separate the exact detuning law from finite-temperature persistence | [Detuning proof](../science/detuning.md), [thermal certificate](../science/thermal_extension.md) and [physical interpretation](../science/interpretation.md) |
 | Reconstruct the finite matrices and figure | [Verification instructions](../verification/README.md) |
 

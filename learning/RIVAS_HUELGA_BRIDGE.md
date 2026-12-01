@@ -203,9 +203,9 @@ Their equality times are $`t_P`$ and $`t_E`$. The full-interpolation proof is su
 
 [Operational meaning](../science/operational_meaning.md) projects the pre-PPT Choi state onto a fixed two-qubit subspace, yielding an entangled conditional state. Standard purification and hashing then give a positive two-way assisted rate. Once the channel is PPT, an adaptive protocol using independent calls and local operations with classical communication preserves PPT and cannot produce reliable maximally entangled pairs. The [primary distillation and binding-channel results](../references/RELATED_WORK.md#distillability-and-two-way-assisted-quantum-communication) supply the established ingredients. The proof does not presume that every higher-dimensional NPT state is distillable.
 
-### 6. Continue to positive temperature with a controlled bound
+### 6. Locate the local thermal boundary
 
-[Thermal extension](../science/thermal_extension.md) starts from strict PPT and witness margins, bounds the channel change, and certifies a point at $`\beta=10^{-4}`$ by rational inequalities. This establishes persistence; it does not supply exact finite-temperature thresholds.
+[Thermal thresholds](../science/thermal_thresholds.md) uses a local Gibbs filter to symmetrize the Choi populations. Temperature splits the four critical partial-transpose modes. Follow how the available positive margins constrain the minors of product vectors and how twirled products attain the constraint. This gives exact onset equations and a critical curve at weak interference. The separate [thermal extension](../science/thermal_extension.md) certifies a point at maximal interference using a generator perturbation bound.
 
 ### 7. Split the paired frequencies on the dissipative scale
 

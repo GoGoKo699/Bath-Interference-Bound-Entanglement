@@ -51,7 +51,7 @@ The static geometry at $`\eta=1`$ is also known from symplectic channel studies.
 
 ## Temperature, degeneracy and perturbations
 
-The exact threshold equations cover $`\beta=0`$. The [thermal certificate](thermal_extension.md) proves a strict PPT-entangled point at $`\beta=10^{-4}`$ and establishes continuity around that point. This is a genuine positive-inverse-temperature example with a faithful Gibbs state. It is not an exact finite-temperature phase diagram, nor a uniform weak-interference statement at a fixed positive inverse temperature.
+The infinite-temperature equations cover the full interference range. At small positive inverse temperature, thermal weighting splits the formerly degenerate partial-transpose modes. The [local thermal boundary](thermal_thresholds.md) gives coincident PPT and EB onsets when inverse temperature exceeds the critical curve, even though the bath still transfers coherence. At maximal interference the [thermal certificate](thermal_extension.md) separately proves a strict PPT-entangled point at $`\beta=10^{-4}`$ and a neighborhood around it.
 
 The energy levels are nondegenerate; the Bohr frequencies are not all distinct. The parameter $`\eta`$ measures bath distinguishability of pathways in the same reference frequency block. In the original Davies generator those frequencies agree exactly. In the clustered generator a controlled splitting of order the dissipative rate is retained as a slow Hamiltonian.
 

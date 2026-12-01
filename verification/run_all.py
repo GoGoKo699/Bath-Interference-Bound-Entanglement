@@ -23,6 +23,7 @@ from detuning_certificate import run_certificate
 from detuning_checks import check_detuning
 import exact_formulas as exact
 import lindblad_model as model
+from thermal_threshold_checks import check_thermal_thresholds
 
 
 OUTPUT_DIRECTORY = Path(__file__).resolve().parent / "results"
@@ -293,6 +294,7 @@ def main() -> None:
             "The certified finite-beta point is not detected as entangled.")
 
     detuning = check_detuning(checks, components, component_weight, run_certificate())
+    thermal_thresholds = check_thermal_thresholds(checks)
 
     result = {
         "schema_version": 1,
@@ -311,6 +313,7 @@ def main() -> None:
         "thermal_examples": thermal_rows,
         "finite_beta_certificate": certificate,
         "detuning": detuning,
+        "weak_interference_thermal_thresholds": thermal_thresholds,
         "illustrative_distillation_rates": capacity_rows,
     }
     OUTPUT_DIRECTORY.mkdir(parents=True, exist_ok=True)
@@ -320,7 +323,8 @@ def main() -> None:
         writer.writeheader()
         writer.writerows(threshold_rows)
 
-    maximum = max(float(entry["max_error"]) for entry in checks.results.values())
+    maximum = max(float(entry["max_error"]) for name, entry in checks.results.items()
+                  if name not in ("thermal_critical_ray_convergence", "thermal_width_ray_convergence"))
     print(json.dumps({"status": "passed", "check_families": len(checks.results),
                       "eta_values": len(ETA_GRID), "beta_values": len(TEMPERATURE_GRID),
                       "maximum_absolute_residual": maximum,

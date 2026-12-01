@@ -7,9 +7,10 @@ An equilibrium reservoir can destroy the ability to communicate quantum informat
 1. [Model and matched thermal dynamics](model.md) defines the four-level Hamiltonian, positive bath-correlation blocks, detailed balance, units and exactly which quantities are held fixed.
 2. [Exact thresholds](exact_thresholds.md) diagonalizes the infinite-temperature channel, proves its PPT boundary and constructs an explicit measure-and-prepare decomposition at its entanglement-breaking boundary.
 3. [Operational meaning](operational_meaning.md) proves that the PPT boundary is exactly the point where two-way assisted quantum capacity becomes zero, using an explicit two-qubit filter before that time.
-4. [Positive-temperature continuation](thermal_extension.md) supplies a rigorous finite-temperature PPT-entangled point and states the perturbations covered by that certificate.
-5. [Detuning on the dissipative scale](detuning.md) gives the exact detuned channel classification, isolated threshold coincidences and a rational positive-temperature example.
-6. [Physical interpretation and scope](interpretation.md) explains the matched comparison, the role of repeated gaps and the distinction from static channel geometry and driven population currents.
+4. [Weak-interference thermal boundary](thermal_thresholds.md) derives the exact local onset equations and the critical curve in inverse temperature and interference.
+5. [Positive-temperature continuation](thermal_extension.md) supplies a rigorous finite-temperature PPT-entangled point at maximal interference and states the perturbations covered by that certificate.
+6. [Detuning on the dissipative scale](detuning.md) gives the exact detuned channel classification, isolated threshold coincidences and a rational positive-temperature example.
+7. [Physical interpretation and scope](interpretation.md) explains the matched comparison, the role of repeated gaps and the distinction from static channel geometry and driven population currents.
 
 The [related-work account](../references/RELATED_WORK.md) identifies the imported results and closest comparisons. The [verification suite](../verification/README.md) independently constructs the finite matrices and checks the analytical formulas; finite checks support the written proofs without replacing them.
 
@@ -57,6 +58,7 @@ Let $`t_P(\eta)`$ and $`t_E(\eta)`$ be their respective unique equality times. F
 | Exact PPT and EB criteria above | Infinite temperature, full interference interpolation | Partial-transpose spectrum, positive-map obstruction and explicit EB decomposition |
 | Two-way capacity is positive exactly before the PPT threshold | Infinite temperature, full interference interpolation | A fixed rank-two filter and preservation of PPT under adaptive channel use |
 | Every positive interference opens a gap, with linear onset at zero interference | Infinite temperature | Threshold equations and differentiation |
+| The PPT and EB onsets coincide above the local thermal boundary | Small positive interference and small inverse temperature, zero detuning | Splitting of PPT eigenvalues, a product-minor inequality and a separable decomposition |
 | A strict PPT-entangled point occurs at positive inverse temperature | Explicit inverse temperature $`\beta=10^{-4}`$, interference $`\eta=1`$ | Exact rational margins and an analytical generator perturbation bound |
 
 For the clustered detuning extension, a diagonal Hamiltonian term $`\delta IZ`$ leaves the full population process fixed. At $`\beta=0`$ the detuned channel is equivalent at each time to an undetuned channel with effective interference in $`[0,\eta]`$. For $`\eta>0`$, there is a nonempty PPT-entangled time interval except at a discrete sequence of detunings where the two thresholds coincide. The detuned positive-temperature example certifies strict persistence via a separate rational calculation. [Exact detuning reduction and certificate](detuning.md)

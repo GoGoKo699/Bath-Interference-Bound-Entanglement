@@ -46,6 +46,8 @@ Time is measured in units of the common dissipative rate; [the model](science/mo
 
 ## A finite-temperature certificate
 
+At zero detuning, the weak-interference interval closes along a thermal boundary. For small $`\eta\gt0`$, the interval exists precisely below $`\beta_c(\eta)=0.670520761360\ldots\,\eta+O(\eta^2)`$. A temperature-induced splitting of four partial-transpose modes selects the PPT threshold. An inequality between the coherence transfers and the remaining positive margins gives the exact entanglement-breaking threshold in the same neighborhood. See [the thermal boundary](science/thermal_thresholds.md).
+
 The effect also occurs at strictly positive inverse temperature. At $`\beta=10^{-4}`$, $`\eta=1`$ and
 
 ```math
@@ -67,6 +69,7 @@ Start with the [scientific overview and definitions](science/README.md), then fo
 | Question | Authoritative account |
 |---|---|
 | Which bath correlations change, and why do populations stay fixed? | [Model and detailed balance](science/model.md) |
+| When does finite temperature close the weak-interference interval? | [Exact local thermal thresholds and critical curve](science/thermal_thresholds.md) |
 | Why are both threshold times exact? | [PPT spectrum and constructive EB proof](science/exact_thresholds.md) |
 | Why is the earlier boundary exactly the loss of positive two-way quantum capacity? | [Local filtering and adaptive PPT obstruction](science/operational_meaning.md) |
 | Does the mechanism survive away from infinite temperature? | [Rigorous thermal certificate](science/thermal_extension.md) |
@@ -98,7 +101,7 @@ The suite constructs the Lindblad superoperator directly from its matrix jumps a
 
 ## Scope
 
-The exact threshold formulas hold at infinite temperature. The detuning law uses a specified diagonal splitting on the dissipative scale and a clustered generator with the stated Lamb-shift convention. The two positive-temperature certificates establish strict interior points. Holding a physical splitting fixed through the fully secular limit resolves the transitions and gives a different generator. The result identifies the sign of two-way quantum capacity, not its value or the unassisted capacity. The current model is a mathematical thermal-reservoir realization; no platform-specific implementation or minimum-dimension claim is assumed.
+The full interference interpolation is solved at infinite temperature. The thermal boundary is local in temperature and interference at zero detuning. The detuning law uses a specified diagonal splitting on the dissipative scale and a clustered generator with the stated Lamb-shift convention. The two positive-temperature certificates establish strict interior points at maximal interference. Holding a physical splitting fixed through the fully secular limit resolves the transitions and gives a different generator. The operational results classify the sign of two-way quantum capacity. The model gives a mathematical thermal-reservoir realization.
 
 ## Purpose and contact
 

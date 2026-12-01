@@ -2,7 +2,7 @@
 
 The exact onset laws in [Exact thresholds](exact_thresholds.md) are proved at infinite temperature. Their physical mechanism is not confined to a maximally mixed stationary state: the Davies model in [Model](model.md) has a strictly PPT, non-entanglement-breaking channel at the explicit positive dimensionless inverse temperature $`\beta=10^{-4}`$. Here $`\beta=\beta_{\mathrm{phys}}E_0`$ and $`t=\kappa t_{\mathrm{phys}}`$ as defined in the model page.
 
-The proof uses strict spectral margins at $`\beta=0`$ and a quantitative channel perturbation bound. It certifies a neighborhood of admissible thermal generators. The [clustered detuning analysis](detuning.md#a-strict-positive-temperature-point) gives a second positive-temperature certificate for a split frequency pair. Both proofs give strict interior points. Exact thermal onset times and a uniform weak-interference law at fixed positive temperature remain open.
+The proof uses strict spectral margins at $`\beta=0`$ and a quantitative channel perturbation bound. It certifies a neighborhood of admissible thermal generators. The [clustered detuning analysis](detuning.md#a-strict-positive-temperature-point) gives a second positive-temperature certificate for a split frequency pair. Both proofs give strict interior points at maximal interference. The [thermal boundary analysis](thermal_thresholds.md) determines the exact onset times for weak interference and small inverse temperature at zero detuning.
 
 ## A strict reference point
 
@@ -238,9 +238,9 @@ The following distinctions are essential:
 
 - The all-$`\eta`$ onset formulas and the linear weak-interference opening law are proved at $`\beta=0`$.
 - At positive temperature, the present theorem proves a strict PPT-entangled channel and nearby intervals for explicit faithful Davies generators. It does not determine their exact PPT or EB onset times.
-- There is no theorem here that every positive temperature supports the mechanism, or that arbitrarily weak interference works at each fixed positive temperature. A temperature neighborhood obtained for one fixed $`\eta`$ is not uniform in $`\eta`$.
+- The [local thermal classification](thermal_thresholds.md) gives equality of the undetuned PPT and EB onsets when inverse temperature exceeds the weak-interference critical curve. A temperature neighborhood obtained for one fixed $`\eta`$ is not uniform in $`\eta`$.
 - The small explicit inverse temperature reflects the conservatism of a simple norm certificate. It is not an asserted physical threshold, and failure of the bound is not evidence of separability.
-- The operational proof of positive two-way capacity at every time before PPT onset is established for the exactly solved $`\beta=0`$ family in [Operational meaning](operational_meaning.md). No exact positive-capacity boundary is inferred at $`\beta>0`$.
+- The operational proof of positive two-way capacity at every time before PPT onset is established for the exactly solved $`\beta=0`$ family in [Operational meaning](operational_meaning.md). The interior certificate alone does not infer an exact positive-capacity boundary at $`\beta>0`$.
 - The time/rate neighborhood keeps the model's Bohr-frequency structure. Splitting the repeated gaps and then taking a fully secular limit is a different operation, discussed in [Model](model.md).
 
 The purpose of this extension is precise: the separation between PPT and entanglement-breaking behavior survives in a genuine finite-temperature detailed-balanced dynamics with a nondegenerate Hamiltonian. It is not a claim that thermal bound entanglement itself is new; the relevant state-level and channel-level antecedents are separated in [Related work](../references/RELATED_WORK.md).

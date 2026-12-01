@@ -1,6 +1,6 @@
 # Reproducing the finite-dimensional checks
 
-The analytical results are proved in [exact_thresholds.md](../science/exact_thresholds.md), [operational_meaning.md](../science/operational_meaning.md), [thermal_extension.md](../science/thermal_extension.md), and [detuning.md](../science/detuning.md). This directory supplies a small independent numerical reconstruction of the physical generator and the concrete channels used in those proofs.
+The analytical results are proved in [exact_thresholds.md](../science/exact_thresholds.md), [operational_meaning.md](../science/operational_meaning.md), [thermal_extension.md](../science/thermal_extension.md), [detuning.md](../science/detuning.md), and [thermal_thresholds.md](../science/thermal_thresholds.md). This directory supplies a small independent numerical reconstruction of the physical generator and the concrete channels used in those proofs.
 
 ## Run the checks
 
@@ -18,7 +18,7 @@ The command writes:
 - [results/verification.json](results/verification.json): parameters, software versions, residuals, commuting triples, thermal certificates, detuning nodes, and illustrative distillation rates.
 - [results/thresholds.csv](results/thresholds.csv): threshold values and EB reconstruction checks.
 
-The checked reference run used Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, and SymPy 1.14.0. It passed 41 check families on nine interference values and three inverse temperatures. Its largest absolute residual was approximately $`7.8\times10^{-15}`$, below the declared $`5\times10^{-11}`$ tolerance. Last-digit floating-point differences across supported platforms are expected; the program checks numerical tolerances rather than byte-identical output.
+The suite includes 50 check families covering nine interference values and three inverse temperatures, plus the thermal grids below. The reference run on Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, and SymPy 1.14.0 gave an absolute matrix residual of approximately $`7.8\times10^{-15}`$, below the declared $`5\times10^{-11}`$ tolerance. Last-digit floating-point differences across supported platforms are expected; the program checks numerical tolerances rather than byte-identical output.
 
 ## What is independently reconstructed
 
@@ -93,6 +93,12 @@ python verification/detuning_certificate.py
 
 [detuning_certificate.py](detuning_certificate.py) uses rational Taylor polynomials for the thermal rates and matrix exponential at $`(\beta,\eta,\delta,t)=(0.1,1,1,0.1895)`$. The rational calculations include a rigorous superoperator error bound below $`2.105\times10^{-9}`$, all shifted principal minors needed for the PPT margin, and the Breuer–Hall expectation. The resulting certified margins are $`\lambda_{\min}(J^\Gamma)\gt0.00399999`$ and witness expectation below $`-0.00378`$. The main suite cross-checks both against floating-point matrices constructed from the Pauli couplings. See the [certificate derivation](../science/detuning.md#a-strict-positive-temperature-point).
 
+## Weak-interference thermal thresholds
+
+[thermal_threshold_checks.py](thermal_threshold_checks.py) assembles the full Choi state from the frequency-block generator at four interference scales. It verifies the critical PPT kernel and the product-minor functional, tests the entanglement condition below the curve, and reconstructs the candidate separable decomposition at and above it. The residual's Gram matrix is tested for positive definiteness and entrywise positivity. Maxfield and Minc's theorem then supplies nonnegative Gram factors in dimension four. Four fixed temperature-to-interference ratios test the predicted leading width.
+
+For interference one hundred-thousandth, the numerical inverse-temperature-to-interference ratio at closure is 0.6705150894. The analytic leading ratio is 0.670520761360. The two convergence checks use tolerances proportional to interference. These tolerances track asymptotic remainder sizes separately from the matrix residuals.
+
 ## Regenerate the figure
 
 Plotting is optional and adds only Matplotlib:
@@ -110,7 +116,7 @@ Run the verification command first. The plot script requires its passing results
 
 Finite samples do not prove a statement for every $`\eta`$, every time, or every temperature. Those quantifiers follow from the analytical identities, convex decomposition, monotonicity arguments, and perturbation inequalities in the scientific pages. The matrix comparison uses double precision. The detuned positive-temperature certificate instead combines exact rational calculations with an analytical Taylor remainder.
 
-The illustrative distillation rates certify positivity in the sampled pre-PPT regime; they are not capacity values or optimized lower bounds. The detuning checks follow the specified diagonal splitting in the clustered model. Exact thermal threshold curves, unassisted capacity and minimal reservoir implementation remain outside the calculations. These remain separate scientific questions.
+The illustrative distillation rates certify positivity in the sampled pre-PPT regime; they are not capacity values or optimized lower bounds. The detuning checks follow the specified diagonal splitting in the clustered model. The thermal threshold checks cover the weak-interference neighborhood at zero detuning. Unassisted capacity and minimal reservoir implementation remain separate questions.
 
 ## Inspect the hosted mathematics
 

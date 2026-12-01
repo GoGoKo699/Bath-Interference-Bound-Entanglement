@@ -335,17 +335,17 @@ Each milestone records a central question, an understanding target, earlier-ID d
 
 **Sources.** **Anchor:** [RH §§3.1–3.2](RIVAS_HUELGA_BRIDGE.md#reading-route) supply complete-positivity context; the adaptive capacity converse is repository-supplied. **Project:** [Adaptive PPT preservation](../science/operational_meaning.md#2-zero-capacity-after-ppt-onset-including-adaptive-protocols), [the later EB threshold](../science/operational_meaning.md#3-entanglement-breaking-at-the-later-threshold), and [operational scope](../science/operational_meaning.md#4-scope-of-the-operational-conclusions).
 
-### M27 — Carry a strict certificate to positive inverse temperature
+### M27 — Find the local thermal boundary
 
-**Central question.** What survives when the stationary state is no longer maximally mixed?
+**Central question.** When do the PPT and EB times coincide after the stationary state ceases to be maximally mixed?
 
-**Understanding target.** Explain why a strict positive PPT margin and a strictly negative fixed witness expectation can survive a bounded generator perturbation. Follow the role of Duhamel's formula, channel contraction, and the separate partial-transpose and witness norm estimates in the explicit $`\beta=10^{-4}`$ certificate. Distinguish this existence-and-neighborhood result from exact thermal onset curves or a claim that arbitrarily weak interference works at a fixed positive inverse temperature.
+**Understanding target.** Explain how a Gibbs filter symmetrizes the Choi populations, how temperature splits the four critical PPT modes, and how the product-minor bound and separable decomposition determine the first EB time. Account for the linear critical curve and the coincident onsets above it. Relate this local result to the strict-interior certificate at maximal interference.
 
 **Dependencies and story role.** Earlier IDs: M04, M08, M09, M17, M19, M20, M23. Extends the physical significance beyond the exactly solved infinite-temperature point while preserving the theorem's quantifiers.
 
-**Conceptual connection.** Strict inequalities make the channel classification robust; they do not transport the entire exact phase diagram to a different temperature.
+**Conceptual connection.** Thermal weighting changes the partial-transpose margins available for representing coherence transfer by product states.
 
-**Sources.** **Anchor:** [RH §§1.2–1.3 and §5.2.8](RIVAS_HUELGA_BRIDGE.md#reading-route) give dynamical and thermal context; the diamond-norm certificate is supplied by the repository. **Project:** [The strict reference point](../science/thermal_extension.md#a-strict-reference-point), [generator-to-channel and witness bounds](../science/thermal_extension.md#passing-from-generators-to-channels-and-witnesses), [the rational certificate](../science/thermal_extension.md#an-entirely-explicit-positive-inverse-temperature), and [thermal scope](../science/thermal_extension.md#scope-of-the-thermal-result).
+**Sources.** **Anchor:** [RH §§1.2–1.3 and §5.2.8](RIVAS_HUELGA_BRIDGE.md#reading-route) give dynamical and thermal context. **Project:** [PPT mode splitting](../science/thermal_thresholds.md#thermal-splitting-of-the-ppt-onset), [exact separability](../science/thermal_thresholds.md#exact-separability-near-the-onset), [critical curve](../science/thermal_thresholds.md#threshold-and-width), and [the strict-interior certificate](../science/thermal_extension.md).
 
 ### M28 — Close and reopen the entanglement window by detuning
 
@@ -375,10 +375,10 @@ Each milestone records a central question, an understanding target, earlier-ID d
 
 **Central question.** What does the complete project establish about how equilibrium noise removes quantum functionality?
 
-**Understanding target.** Give a connected account from bath pathway indistinguishability to coherence transfer, the exact PPT and EB thresholds, and the three duration regimes of the channel. Explain why identical population dynamics, identical bare coherence self-damping, detailed balance, and a common infinite-temperature spectral gap coexist with a bound-entangled interval. Include the construction at the later boundary and the matching operational bounds at the earlier one. Explain how detuning closes or reopens the interval while leaving the population process fixed. State the scope of the separate positive-temperature certificates.
+**Understanding target.** Give a connected account from bath pathway indistinguishability to coherence transfer, the exact PPT and EB thresholds, and the three duration regimes of the channel. Explain why identical population dynamics, identical bare coherence self-damping, detailed balance, and a common infinite-temperature spectral gap coexist with a bound-entangled interval. Include the construction at the later boundary and the matching operational bounds at the earlier one. Explain how the local thermal boundary and the exact detuning closures change the interval while the population process stays matched in each comparison.
 
 **Dependencies and story role.** Earlier IDs: M14, M16, M17, M18, M22, M23, M26, M27, M28, M29. Integrates the narrative into the project's full physical and mathematical conclusion.
 
 **Conceptual connection.** Thermal relaxation, loss of distillable entanglement, and a measure-and-prepare description are distinct properties whose relation depends on how the bath combines equal-frequency transition pathways.
 
-**Sources.** **Anchor:** [The RH reading route and bridge](RIVAS_HUELGA_BRIDGE.md#reading-route) supply the open-systems foundation; the synthesis uses the project's complete argument. **Project:** [Scientific overview](../science/README.md), [exact thresholds](../science/exact_thresholds.md), [operational meaning](../science/operational_meaning.md), [thermal persistence](../science/thermal_extension.md), [clustered detuning](../science/detuning.md), and [interpretation and scope](../science/interpretation.md).
+**Sources.** **Anchor:** [The RH reading route and bridge](RIVAS_HUELGA_BRIDGE.md#reading-route) supply the open-systems foundation; the synthesis uses the project's complete argument. **Project:** [Scientific overview](../science/README.md), [exact thresholds](../science/exact_thresholds.md), [operational meaning](../science/operational_meaning.md), [the thermal boundary](../science/thermal_thresholds.md), [clustered detuning](../science/detuning.md), and [interpretation and scope](../science/interpretation.md).

@@ -47,6 +47,12 @@ together with a diagonal Hamiltonian, real Hermitian diagonal noise, and faithfu
 
 The present family enters precisely that excluded class when $`\eta>0`$. It retains quantum detailed balance while introducing bath correlations within repeated-frequency blocks. The resolved endpoint $`\eta=0`$ is consistent with the earlier equality theorem. There is no contradiction: the hypotheses differ. Here the full classical generator is independent of $`\eta`$, so stationary currents and all population trajectories are identical across the comparison. The mechanism for the gap is coherence transfer caused by bath-path interference, rather than stationary classical irreversibility. The relation to this predecessor is part of the scientific attribution, not merely a bibliographic similarity.
 
+## The local thermal boundary
+
+The resolved-jump proof above supplies the local Gibbs symmetrization and the Gram decomposition after the transfer entries have been removed. [Johnston and MacLean](https://doi.org/10.13001/1081-3810.3842) characterize separability under conjugate local diagonal-unitary symmetry through pairwise completely positive matrices. This symmetry applies to the residual after the specified product terms account for the transfers. [Maxfield and Minc](https://doi.org/10.1017/S0013091500014681) prove that positive semidefinite entrywise nonnegative matrices up to dimension four admit nonnegative Gram factors.
+
+The [local threshold calculation](../science/thermal_thresholds.md) uses a product-minor inequality for the transferred coherences and constructs product terms that saturate it. This yields both exact local thresholds and the critical curve of the matched Davies dynamics. The earlier norm bounds certify strict points, whereas the onset calculation resolves the transition as temperature and interference tend to zero together.
+
 ## Clustered weak coupling and the detuning result
 
 [Anton Trushechkin, *Unified Gorini–Kossakowski–Lindblad–Sudarshan quantum master equation beyond the secular approximation*](https://doi.org/10.1103/PhysRevA.103.062226), Phys. Rev. A **103**, 062226 (2021), `trushechkin2021unified`, derives a master equation for clusters of Bohr frequencies split on the dissipative scale. Eqs. (9)–(15) and Appendix A of the [author preprint](https://arxiv.org/pdf/2103.12042v3) give the reference-frequency dissipator, retained slow Hamiltonian and stationary reference Gibbs state. These results supply the effective-generator framework.

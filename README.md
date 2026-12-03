@@ -62,6 +62,17 @@ When the splitting is comparable to the dissipative rate, the clustered weak-cou
 
 The same proof page gives a separate rational certificate at $`\beta=0.1`$, $`\eta=\delta=1`$, and $`t=0.1895`$. At that point the minimum eigenvalue of the Choi partial transpose exceeds $`0.00399999`$, and the Breuer–Hall witness expectation is below $`-0.00378`$.
 
+## The thermal window near a detuning node
+
+When the detuning differs from an infinite-temperature node by order $`\eta^2`$, the interference surviving at onset has order $`\eta^3`$. A positive inverse temperature on the same scale narrows the PPT-entangled interval and can close it exactly.
+
+```math
+\delta=\sqrt{d_j^2+\eta^2}+\xi\eta^2,\qquad \beta=b\eta^3,
+\qquad d_j=\frac{j\pi}{2t_0}.
+```
+
+Here $`t_0`$ is the common resolved-jump onset. At the first detuning node the leading width is positive for $`0\le b<0.071996197197\ldots|\xi|`$. For fixed $`b`$ strictly above that boundary, the PPT and entanglement-breaking onsets coincide for all sufficiently small $`\eta`$. At equality the cubic width coefficient vanishes. [The joint scaling proof](science/thermal_detuning.md) gives the coefficient and the argument for exact closure.
+
 ## Read the science
 
 Start with the [scientific overview and definitions](science/README.md), then follow the model, threshold proof and operational interpretation.
@@ -74,6 +85,7 @@ Start with the [scientific overview and definitions](science/README.md), then fo
 | Why is the earlier boundary exactly the loss of positive two-way quantum capacity? | [Local filtering and adaptive PPT obstruction](science/operational_meaning.md) |
 | Does the mechanism survive away from infinite temperature? | [Rigorous thermal certificate](science/thermal_extension.md) |
 | When does detuning close the PPT-entangled interval? | [Clustered generator, exact closure law and finite-temperature certificate](science/detuning.md) |
+| How does temperature compete with the remaining transfer near a detuning node? | [Cubic scaling and exact closure](science/thermal_detuning.md) |
 | What do repeated gaps and the comparison with resolved jumps mean physically? | [Interpretation and scope](science/interpretation.md) |
 | Which ingredients and nearby phenomena were already known? | [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib) |
 | How can the finite calculations be reproduced? | [Verification](verification/README.md) |
@@ -97,11 +109,11 @@ python3 -m pip install -r verification/requirements.txt
 python3 verification/run_all.py
 ```
 
-The suite constructs the Lindblad superoperator directly from its matrix jumps and compares it with the analytical Pauli solution. It checks thermal stationarity and detailed balance, population matching, Choi and partial-transpose spectra, the EB decomposition and the two-qubit filtering certificate. The detuning checks reconstruct the full channel and verify the separate rational thermal certificate. The [verification instructions](verification/README.md) distinguish these finite checks from the general analytical proofs and document the plot.
+The suite constructs the Lindblad superoperator directly from its matrix jumps and compares it with the analytical Pauli solution. It checks thermal stationarity and detailed balance, population matching, Choi and partial-transpose spectra, the EB decomposition and the two-qubit filtering certificate. The detuning checks reconstruct the full channel, verify the separate rational thermal certificate, and bracket the cubic width on both sides of the first two nodes. The [verification instructions](verification/README.md) distinguish these finite checks from the general analytical proofs and document the plot.
 
 ## Scope
 
-The full interference interpolation is solved at infinite temperature. The thermal boundary is local in temperature and interference at zero detuning. The detuning law uses a specified diagonal splitting on the dissipative scale and a clustered generator with the stated Lamb-shift convention. The two positive-temperature certificates establish strict interior points at maximal interference. Holding a physical splitting fixed through the fully secular limit resolves the transitions and gives a different generator. The operational results classify the sign of two-way quantum capacity. The model gives a mathematical thermal-reservoir realization.
+The full interference interpolation is solved at infinite temperature. The thermal boundary is local in temperature and interference at zero detuning. The detuning law uses a specified diagonal splitting on the dissipative scale and a clustered generator with the stated Lamb-shift convention. The two positive-temperature certificates establish strict interior points at maximal interference. The cubic law takes weak interference at a fixed node and fixed scaled thermal and detuning offsets. Holding a physical splitting fixed through the fully secular limit resolves the transitions and gives a different generator. The operational results classify the sign of two-way quantum capacity. The model gives a mathematical thermal-reservoir realization.
 
 ## Purpose and contact
 

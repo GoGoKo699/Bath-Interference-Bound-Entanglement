@@ -1,6 +1,6 @@
 # Reproducing the finite-dimensional checks
 
-The analytical results are proved in [exact_thresholds.md](../science/exact_thresholds.md), [operational_meaning.md](../science/operational_meaning.md), [thermal_extension.md](../science/thermal_extension.md), [detuning.md](../science/detuning.md), and [thermal_thresholds.md](../science/thermal_thresholds.md). This directory supplies a small independent numerical reconstruction of the physical generator and the concrete channels used in those proofs.
+The analytical results are proved in [exact_thresholds.md](../science/exact_thresholds.md), [operational_meaning.md](../science/operational_meaning.md), [thermal_extension.md](../science/thermal_extension.md), [detuning.md](../science/detuning.md), [thermal_thresholds.md](../science/thermal_thresholds.md), and [thermal_detuning.md](../science/thermal_detuning.md). This directory supplies a small independent numerical reconstruction of the physical generator and the concrete channels used in those proofs.
 
 ## Run the checks
 
@@ -18,7 +18,7 @@ The command writes:
 - [results/verification.json](results/verification.json): parameters, software versions, residuals, commuting triples, thermal certificates, detuning nodes, and illustrative distillation rates.
 - [results/thresholds.csv](results/thresholds.csv): threshold values and EB reconstruction checks.
 
-The suite includes 50 check families covering nine interference values and three inverse temperatures, plus the thermal grids below. The reference run on Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, and SymPy 1.14.0 gave an absolute matrix residual of approximately $`7.8\times10^{-15}`$, below the declared $`5\times10^{-11}`$ tolerance. Last-digit floating-point differences across supported platforms are expected; the program checks numerical tolerances rather than byte-identical output.
+The suite includes 52 check families covering nine interference values and three inverse temperatures, plus the thermal grids below. The reference run on Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, and SymPy 1.14.0 gave an absolute matrix residual of approximately $`7.8\times10^{-15}`$, below the declared $`5\times10^{-11}`$ tolerance. Last-digit floating-point differences across supported platforms are expected; the program checks numerical tolerances rather than byte-identical output.
 
 ## What is independently reconstructed
 
@@ -111,6 +111,12 @@ python verification/plot_thresholds.py
 Run the verification command first. The plot script requires its passing results file and uses the same exact scalar threshold functions. It writes [figures/thresholds.svg](../figures/thresholds.svg) and [figures/thresholds.png](../figures/thresholds.png). The plot shows the neighborhood of the two thresholds; the vertical axis begins at $`t=0.155`$.
 
 ![PPT and EB threshold curves with the intermediate PPT-entangled interval](../figures/thresholds.svg)
+
+## Joint thermal and detuning scaling
+
+[thermal_detuning_checks.py](thermal_detuning_checks.py) assembles the full complex Choi matrices at offsets on both sides of the first two detuning nodes. It verifies the matched population generator, the scale of the effective transfer, the error of the real surrogate and the first-PPT kernel above the critical ray. Below that ray it brackets the width with a complex-minor obstruction and a real product decomposition that reserves a separable ball for the complex perturbation. The [results](results/verification.json) give scaled finite-sample brackets and their limiting coefficients.
+
+At the first node with unit scaled detuning offsets and half the critical thermal coefficient, the two brackets approach $`0.000674403271\ldots`$ for the time width divided by $`\eta^3`$. Above the critical ray the program checks the exact kernel and the positive decomposition budget of the real surrogate on the exposed face. The proof separates those diagnostics from the relative-interior argument for exact closure of the complex channel.
 
 ## Limits of these checks
 

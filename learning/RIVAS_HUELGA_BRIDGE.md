@@ -211,6 +211,8 @@ Their equality times are $`t_P`$ and $`t_E`$. The full-interpolation proof is su
 
 The anchor's weak-coupling and secular calculations help distinguish the clustered and resolved limits. The later clustered construction retains the reference-frequency bath blocks and includes $`\delta IZ`$ in the slow Hamiltonian. It keeps the population dynamics fixed. At infinite temperature the two-dimensional transfer block lets us calculate the effective interference and derive exact closures and reopenings. A separate rational calculation proves a detuned PPT-entangled point at positive temperature. [Detuning proof](../science/detuning.md) · [Clustered weak-coupling attribution](../references/RELATED_WORK.md#clustered-weak-coupling-and-the-detuning-result)
 
+Near a node, a quadratic change in detuning leaves a cubic transfer. The [joint scaling proof](../science/thermal_detuning.md) explains why the surviving transfer competes with the thermal splitting and why exact closure above the critical ray needs a separability argument on the PPT face. The [numerical route](../verification/README.md#joint-thermal-and-detuning-scaling) checks the competing orders with complex Choi matrices.
+
 Together these steps show why an unchanged population generator need not fix the lifetime of channel entanglement. At zero detuning, for every $`\eta>0`$ at $`\beta=0`$, $`t_P\lt t_E`$: throughout $`[t_P,t_E)`$ the channel has zero two-way assisted quantum capacity but an entangled Choi state. The [weak-interference law](../science/exact_thresholds.md#5-threshold-ordering-and-weak-interference-behavior) determines how that interval opens.
 
 ## Physical scope

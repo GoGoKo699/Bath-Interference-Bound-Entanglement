@@ -10,7 +10,8 @@ An equilibrium reservoir can destroy the ability to communicate quantum informat
 4. [Weak-interference thermal boundary](thermal_thresholds.md) derives the exact local onset equations and the critical curve in inverse temperature and interference.
 5. [Positive-temperature continuation](thermal_extension.md) supplies a rigorous finite-temperature PPT-entangled point at maximal interference and states the perturbations covered by that certificate.
 6. [Detuning on the dissipative scale](detuning.md) gives the exact detuned channel classification, isolated threshold coincidences and a rational positive-temperature example.
-7. [Physical interpretation and scope](interpretation.md) explains the matched comparison, the role of repeated gaps and the distinction from static channel geometry and driven population currents.
+7. [Thermal scaling near a detuning node](thermal_detuning.md) gives the cubic width law and exact above-critical closure for the joint limit.
+8. [Physical interpretation and scope](interpretation.md) explains the matched comparison, the role of repeated gaps and the distinction from static channel geometry and driven population currents.
 
 The [related-work account](../references/RELATED_WORK.md) identifies the imported results and closest comparisons. The [verification suite](../verification/README.md) independently constructs the finite matrices and checks the analytical formulas; finite checks support the written proofs without replacing them.
 
@@ -62,6 +63,8 @@ Let $`t_P(\eta)`$ and $`t_E(\eta)`$ be their respective unique equality times. F
 | A strict PPT-entangled point occurs at positive inverse temperature | Explicit inverse temperature $`\beta=10^{-4}`$, interference $`\eta=1`$ | Exact rational margins and an analytical generator perturbation bound |
 
 For the clustered detuning extension, a diagonal Hamiltonian term $`\delta IZ`$ leaves the full population process fixed. At $`\beta=0`$ the detuned channel is equivalent at each time to an undetuned channel with effective interference in $`[0,\eta]`$. For $`\eta>0`$, there is a nonempty PPT-entangled time interval except at a discrete sequence of detunings where the two thresholds coincide. The detuned positive-temperature example certifies strict persistence via a separate rational calculation. [Exact detuning reduction and certificate](detuning.md)
+
+At an order-$`\eta^2`$ offset from a detuning node, an order-$`\eta^3`$ inverse temperature competes with the remaining transfer. The joint limit gives a cubic width coefficient below a critical ray and exact coincident onsets strictly above it. [Joint thermal and detuning proof](thermal_detuning.md)
 
 ## Why the comparison is controlled
 

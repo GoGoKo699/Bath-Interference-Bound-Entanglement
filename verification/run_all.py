@@ -24,6 +24,7 @@ from detuning_checks import check_detuning
 import exact_formulas as exact
 import lindblad_model as model
 from thermal_threshold_checks import check_thermal_thresholds
+from thermal_detuning_checks import check_thermal_detuning
 
 
 OUTPUT_DIRECTORY = Path(__file__).resolve().parent / "results"
@@ -295,6 +296,7 @@ def main() -> None:
 
     detuning = check_detuning(checks, components, component_weight, run_certificate())
     thermal_thresholds = check_thermal_thresholds(checks)
+    thermal_detuning = check_thermal_detuning(checks)
 
     result = {
         "schema_version": 1,
@@ -314,6 +316,7 @@ def main() -> None:
         "finite_beta_certificate": certificate,
         "detuning": detuning,
         "weak_interference_thermal_thresholds": thermal_thresholds,
+        "joint_thermal_detuning": thermal_detuning,
         "illustrative_distillation_rates": capacity_rows,
     }
     OUTPUT_DIRECTORY.mkdir(parents=True, exist_ok=True)

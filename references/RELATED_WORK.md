@@ -59,6 +59,12 @@ The [local threshold calculation](../science/thermal_thresholds.md) uses a produ
 
 The [detuning calculation](../science/detuning.md) applies that framework to the specified $`IZ`$ splitting and the two correlated bath blocks. At infinite temperature, explicit rephasing maps each time slice to the established zero-detuning family. This gives exact detunings where both thresholds agree and identifies nearby detunings with a strict interval. The resolved-jump comparison inside [Current-Induced Bound Entanglement](https://github.com/GoGoKo699/Current-Induced-Bound-Entanglement/blob/7859be5a543878ee31191ff80dc4b344b0405dac/science/reversible_proof.md) excludes transfer at the generator level. Here the transfer is present in the generator and can vanish at the threshold after finite evolution. A rational certificate separately establishes a strict detuned example at positive temperature.
 
+## Joint thermal and detuning scaling
+
+[Leonid Gurvits and Howard Barnum, *Largest separable balls around the maximally mixed bipartite quantum state*](https://doi.org/10.1103/PhysRevA.66.062311), Phys. Rev. A **66**, 062311 (2002), `gurvits2002balls`, prove that a Hermitian perturbation of the identity with Frobenius norm at most one is separable in the unnormalized bipartite cone. This supplies the interior perturbation step for the [joint scaling law](../science/thermal_detuning.md). At the PPT crossing the proof instead constructs a reserve inside the face cut out by the partial-transpose kernel, which is spanned by a Schmidt-rank-two vector. This allows a finite-temperature complex Choi perturbation while preserving the exact equality of the positive-partial-transpose and measure-and-prepare onsets on above-critical paths.
+
+The clustered weak-coupling construction supplies the generator. The static symplectic case and the resolved-jump reversible theorem give separate benchmarks for the channel. The joint result quantifies how cancellations in the transferred coherence compete with thermal population changes between those regimes. It uses a fixed generator family and a fixed detuning node in the weak-interference limit.
+
 ## Noise-induced bound entanglement and eventual channel behavior
 
 | Primary source | Established result relevant here | Distinction of the present trajectory |

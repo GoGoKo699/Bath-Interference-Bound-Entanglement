@@ -351,13 +351,13 @@ Each milestone records a central question, an understanding target, earlier-ID d
 
 **Central question.** When can a frequency splitting close the interval even while the bath still transfers coherences?
 
-**Understanding target.** Explain why the dissipative-scale splitting retains the paired bath blocks. Follow the local rephasing that reduces the detuned channel to the undetuned proof and show why both boundaries coincide exactly when the transfer vanishes at the resolved threshold. Distinguish that exact infinite-temperature statement from the rational positive-temperature certificate and the fully secular limit.
+**Understanding target.** Explain why the dissipative-scale splitting retains the paired bath blocks. Follow the local rephasing that reduces the detuned channel to the undetuned proof and show why both boundaries coincide exactly when the transfer vanishes at the resolved threshold. Explain why an offset quadratic in the interference leaves a cubic transfer, how thermal splitting competes with it, and how a separable reserve within the PPT face proves exact coincidence above the critical ray. Identify the order of limits.
 
 **Dependencies and story role.** Earlier IDs: M05, M06, M08, M15, M16, M17, M18, M19, M22, M23, M27. Reuses the undetuned classification and applies it to a specified slow coherent perturbation.
 
-**Conceptual connection.** The bath fixes the population dynamics. The coherent phase accumulated inside the transfer block controls whether that transfer survives at the threshold.
+**Conceptual connection.** The bath fixes the population dynamics. The coherent phase controls how much transfer survives at onset. The remaining transfer and the thermal change of the positive margins can then be compared on the same scale.
 
-**Sources.** **Anchor:** [RH §§5.2.3, 5.2.6, and 5.2.8](RIVAS_HUELGA_BRIDGE.md#reading-route), for the weak-coupling limit, secular scope, and thermal state. **Project:** [Clustered detuning and exact threshold reduction](../science/detuning.md), [the two weak-coupling limits](../science/model.md#detuning-and-the-secular-order-of-limits), and [physical scope](RIVAS_HUELGA_BRIDGE.md#physical-scope).
+**Sources.** **Anchor:** [RH §§5.2.3, 5.2.6, and 5.2.8](RIVAS_HUELGA_BRIDGE.md#reading-route), for the weak-coupling limit, secular scope, and thermal state. **Project:** [Clustered detuning and exact threshold reduction](../science/detuning.md), [joint thermal and detuning law](../science/thermal_detuning.md), [the two weak-coupling limits](../science/model.md#detuning-and-the-secular-order-of-limits), and [physical scope](RIVAS_HUELGA_BRIDGE.md#physical-scope).
 
 ### M29 — Identify the contribution and the evidence supporting it
 
@@ -375,10 +375,10 @@ Each milestone records a central question, an understanding target, earlier-ID d
 
 **Central question.** What does the complete project establish about how equilibrium noise removes quantum functionality?
 
-**Understanding target.** Give a connected account from bath pathway indistinguishability to coherence transfer, the exact PPT and EB thresholds, and the three duration regimes of the channel. Explain why identical population dynamics, identical bare coherence self-damping, detailed balance, and a common infinite-temperature spectral gap coexist with a bound-entangled interval. Include the construction at the later boundary and the matching operational bounds at the earlier one. Explain how the local thermal boundary and the exact detuning closures change the interval while the population process stays matched in each comparison.
+**Understanding target.** Give a connected account from bath pathway indistinguishability to coherence transfer, the exact PPT and EB thresholds, and the three duration regimes of the channel. Explain why identical population dynamics, identical bare coherence self-damping, detailed balance, and a common infinite-temperature spectral gap coexist with a bound-entangled interval. Include the construction at the later boundary and the matching operational bounds at the earlier one. Explain how the local thermal boundary and detuning closures meet in the cubic law while the population process stays matched at fixed temperature.
 
 **Dependencies and story role.** Earlier IDs: M14, M16, M17, M18, M22, M23, M26, M27, M28, M29. Integrates the narrative into the project's full physical and mathematical conclusion.
 
 **Conceptual connection.** Thermal relaxation, loss of distillable entanglement, and a measure-and-prepare description are distinct properties whose relation depends on how the bath combines equal-frequency transition pathways.
 
-**Sources.** **Anchor:** [The RH reading route and bridge](RIVAS_HUELGA_BRIDGE.md#reading-route) supply the open-systems foundation; the synthesis uses the project's complete argument. **Project:** [Scientific overview](../science/README.md), [exact thresholds](../science/exact_thresholds.md), [operational meaning](../science/operational_meaning.md), [the thermal boundary](../science/thermal_thresholds.md), [clustered detuning](../science/detuning.md), and [interpretation and scope](../science/interpretation.md).
+**Sources.** **Anchor:** [The RH reading route and bridge](RIVAS_HUELGA_BRIDGE.md#reading-route) supply the open-systems foundation; the synthesis uses the project's complete argument. **Project:** [Scientific overview](../science/README.md), [exact thresholds](../science/exact_thresholds.md), [operational meaning](../science/operational_meaning.md), [the thermal boundary](../science/thermal_thresholds.md), [clustered detuning](../science/detuning.md), [thermal scaling near a node](../science/thermal_detuning.md), and [interpretation and scope](../science/interpretation.md).

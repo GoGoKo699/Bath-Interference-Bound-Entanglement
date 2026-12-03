@@ -25,6 +25,15 @@
       "expected_text": "tP≤t<tE"
     },
     {
+      "path": "README.md",
+      "index": 25,
+      "source_sha256": "7ee5c1e895aa875ae7e27003256b2fa68503dbcfd02b3e4ab0a92fa47c933df9",
+      "required_text": [
+        "β=bη3",
+        "dj="
+      ]
+    },
+    {
       "path": "learning/MILESTONES.md",
       "index": 1,
       "source_sha256": "4ede8bd0d8f7cd945b1339a66698ae06565def73cfaeace3651cb7be2f402fe7",
@@ -237,6 +246,24 @@
       "index": 51,
       "source_sha256": "e747bcf2736ef269d39c6151ffe03b9f7d60ce29fab676bcd7b9c385b0eafb60",
       "expected_text": "⟨ΩD|ω|ΩD⟩=Tr[(|ΩD⟩⟨ΩD|)ΓωΓ]=1DTr(FswapωΓ)≤1D,"
+    },
+    {
+      "path": "science/thermal_detuning.md",
+      "index": 15,
+      "source_sha256": "e79ae7f0a130bc4a7ee2264b72ceeee0c61d7eaab92351086f4393f596173cee",
+      "required_text": [
+        "tE−tP=Wη3+o(η3)",
+        "0≤b<bc",
+        "b≥bc"
+      ]
+    },
+    {
+      "path": "science/thermal_detuning.md",
+      "index": 33,
+      "source_sha256": "415629cd2d90ed39250640dff3bdf02d305860589421aef7290243605aa02c9b",
+      "required_text": [
+        "O(βη)=O(η4)"
+      ]
     },
     {
       "path": "science/thermal_extension.md",

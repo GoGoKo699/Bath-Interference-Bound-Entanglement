@@ -9,6 +9,7 @@ Two-way assisted quantum capacity sign and explicit two-qubit filtering: science
 Exact local PPT/EB thresholds, critical thermal curve and weak-interference width: science/thermal_thresholds.md
 Analytical positive-temperature certificate and perturbation domain: science/thermal_extension.md
 Clustered detuning, exact threshold coincidences and rational finite-temperature certificate: science/detuning.md
+Joint weak-interference scaling near a detuning node, cubic width and exact above-ray coincidence: science/thermal_detuning.md
 Physical synthesis, resource interpretation, detuning and Lamb-shift boundaries: science/interpretation.md
 Prior results, source versions and contribution boundaries: references/RELATED_WORK.md
 Structured references: references/references.bib
@@ -28,5 +29,5 @@ Preserve these distinctions:
 - Exact all-interference threshold formulas hold at inverse temperature zero. For weak interference and small inverse temperature at zero detuning, the exact local thresholds show that the interval closes on the critical thermal curve. Separate rigorous examples certify maximal-interference persistence.
 - Two-way capacity is proved positive before the PPT boundary and zero from that boundary onward; its numerical value and unassisted capacity are not characterized.
 - The endpoint static symplectic geometry and general PPT/EB facts are imported ingredients. The account develops a matched Davies family and its exact dynamical boundaries.
-- The specified IZ splitting on the dissipative scale preserves populations and gives exact detuning closures at zero inverse temperature. Fixed physical splitting followed by the fully secular limit is a different model.
+- The specified IZ splitting on the dissipative scale preserves populations and gives exact detuning closures at zero inverse temperature. Near a node, quadratic detuning offsets and cubic inverse-temperature paths give the joint width law. The result takes the clustered weak-coupling limit first. Fixed physical splitting followed by the fully secular limit is a different model.
 - Science pages own the claims and proofs. Verification is supporting finite evidence, not a substitute for those proofs.

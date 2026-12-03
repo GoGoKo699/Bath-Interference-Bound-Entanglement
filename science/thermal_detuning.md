@@ -91,7 +91,7 @@ For any fixed $`u\gt u_E`$, the real surrogate has strictly positive cross-parit
 
 ## Exact closure above the critical ray
 
-Fix $`b\gt b_c`$ and work at the actual $`t_P`$. A further local diagonal phase makes $`c_{23}`$ positive real. The phase change has size $`O(\eta^4)`$ since the corresponding element of the real surrogate has a strictly positive limit. Then the actual partial transpose is supported on $`\mathcal H=w_{23}^{\perp}`$. Adjust the two symmetric basis populations $`p_{23},p_{32}`$ of the real surrogate by $`O(\eta^4)`$, setting their common slack to zero. The adjusted surrogate is also supported on $`\mathcal H`$ after partial transpose. The remaining three cross-parity slacks are positive at order $`\eta^3`$, and the difference between the first square-root budget and the sum of the transfers has positive coefficient $`4\sqrt2 Lb-M`$.
+Fix $`b\gt b_c`$ and work at the actual $`t_P`$. A further local diagonal phase makes $`c_{23}`$ positive real. The phase change has size $`O(\eta^4)`$ since the corresponding element of the real surrogate has a strictly positive limit. Then the actual partial transpose is supported on $`\mathcal H=\{v:\langle w_{23},v\rangle=0\}`$. Adjust the two symmetric basis populations $`p_{23},p_{32}`$ of the real surrogate by $`O(\eta^4)`$, setting their common slack to zero. The adjusted surrogate is also supported on $`\mathcal H`$ after partial transpose. The remaining three cross-parity slacks are positive at order $`\eta^3`$, and the difference between the first square-root budget and the sum of the transfers has positive coefficient $`4\sqrt2 Lb-M`$.
 
 The following separable matrix can supply a reserve within this face:
 

@@ -50,7 +50,7 @@ For $`t=t_0+u\eta^3`$ and bounded $`u`$, put $`\omega=\sqrt{\delta^2-\eta^2}`$. 
 
 ```math
 2\omega t=j\pi+2t_0\xi\eta^2+O(\eta^3),\qquad
-h(t)=\frac{\operatorname{arsinh}|B|}{2t}=s\eta^3+O(\eta^4).
+h(t)=\frac{\mathrm{arsinh}|B|}{2t}=s\eta^3+O(\eta^4).
 ```
 
 On this time scale the rephased matrix differs from the real undetuned surrogate by
@@ -72,7 +72,7 @@ p_{ij}-|c_{ij}|=[Du+(E_i+E_j)Lb]\eta^3+O(\eta^4),
 
 where $`E=(4,2,-4,-2)`$. Every other block has a fixed positive margin at the common resolved point. If $`b>0`$, the last block is uniquely tight near the threshold. At $`b=0`$, the exact rephasing makes all four tight at the same time. The cross-parity derivatives with respect to $`t`$ are continuous near the resolved point and approach $`D>0`$. The resulting local crossing gives the first PPT time because composing with further channels preserves PPT. For the same reason, the rank-two negative vector immediately before onset identifies the boundary for positive two-way assisted quantum capacity via [two-qubit projection and the adaptive PPT obstruction](operational_meaning.md).
 
-For a complex matrix $`R`$ of this structure, put $`\bar g_{ij}=p_{ij}-\operatorname{Re}c_{ij}`$ and $`w_{ij}=|ij\rangle-|ji\rangle`$. If $`R`$ is separable, its partial transpose is a sum of projectors on products $`x\otimes z`$. With $`D_{ij}=x_i z_j-x_j z_i`$, we have $`\sum|D_{ij}|^2=2\bar g_{ij}`$ and $`\sum D_{02}\overline{D_{13}}=\langle w_{02},R^\Gamma w_{13}\rangle`$. The product-minor identity $`D_{02}D_{13}=D_{03}D_{12}+D_{01}D_{23}`$ and Cauchy–Schwarz give the necessary condition
+For a complex matrix $`R`$ of this structure, put $`\bar g_{ij}=p_{ij}-\mathrm{Re}c_{ij}`$ and $`w_{ij}=|ij\rangle-|ji\rangle`$. If $`R`$ is separable, its partial transpose is a sum of projectors on products $`x\otimes z`$. With $`D_{ij}=x_i z_j-x_j z_i`$, we have $`\sum|D_{ij}|^2=2\bar g_{ij}`$ and $`\sum D_{02}\overline{D_{13}}=\langle w_{02},R^\Gamma w_{13}\rangle`$. The product-minor identity $`D_{02}D_{13}=D_{03}D_{12}+D_{01}D_{23}`$ and Cauchy–Schwarz give the necessary condition
 
 ```math
 \frac12\left|\langle w_{02},R^\Gamma w_{13}\rangle\right|

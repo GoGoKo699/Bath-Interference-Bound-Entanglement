@@ -118,9 +118,17 @@ Run the verification command first. The plot script requires its passing results
 
 At the first node with unit scaled detuning offsets and half the critical thermal coefficient, the two brackets approach $`0.000674403271\ldots`$ for the time width divided by $`\eta^3`$. Above the critical ray the program checks the exact kernel and the positive decomposition budget of the real surrogate on the exposed face. The proof separates those diagnostics from the relative-interior argument for exact closure of the complex channel.
 
+## Maximal-interference thermal closure
+
+```bash
+python verification/thermal_endpoint_checks.py
+```
+
+The check uses interval arithmetic with exact decimal input endpoints. It verifies the first-PPT root on fourteen temperature subintervals, the strict margins in the other partial-transpose blocks, the sign of the derivative of the first-PPT discriminant and the positive margins needed for the product-state allocation. Matrix exponentials are enclosed with a scaled Taylor series and a geometric remainder bound. The derivative of each exponential is enclosed through a block matrix. The endpoint test bisects the two time brackets to certify the opposite discriminant signs. A separate numerical reconstruction applies both twirled product allocations to the full Choi matrix at three sample points. The output includes the critical inverse-temperature enclosure, uniform margins and the reconstruction residual. [Proof and scope](../science/thermal_endpoint.md)
+
 ## Limits of these checks
 
-Finite samples do not prove a statement for every $`\eta`$, every time, or every temperature. Those quantifiers follow from the analytical identities, convex decomposition, monotonicity arguments, and perturbation inequalities in the scientific pages. The matrix comparison uses double precision. The detuned positive-temperature certificate instead combines exact rational calculations with an analytical Taylor remainder.
+Finite samples do not prove a statement for every $`\eta`$, every time, or every temperature. Those quantifiers follow from the analytical identities, convex decomposition, monotonicity arguments, and perturbation inequalities in the scientific pages. The matrix comparison uses double precision. The detuned positive-temperature certificate combines exact rational calculations with an analytical Taylor remainder. The maximal-interference check certifies interval bounds across its entire temperature domain.
 
 The illustrative distillation rates certify positivity in the sampled pre-PPT regime; they are not capacity values or optimized lower bounds. The detuning checks follow the specified diagonal splitting in the clustered model. The thermal threshold checks cover the weak-interference neighborhood at zero detuning. Unassisted capacity and minimal reservoir implementation remain separate questions.
 

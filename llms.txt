@@ -8,6 +8,7 @@ Exact infinite-temperature PPT/EB thresholds, constructive EB decomposition and 
 Two-way assisted quantum capacity sign and explicit two-qubit filtering: science/operational_meaning.md
 Exact local PPT/EB thresholds, critical thermal curve and weak-interference width: science/thermal_thresholds.md
 Analytical positive-temperature certificate and perturbation domain: science/thermal_extension.md
+Maximal-interference finite-temperature closure, separate transfer decomposition and certified critical inverse temperature: science/thermal_endpoint.md
 Clustered detuning, exact threshold coincidences and rational finite-temperature certificate: science/detuning.md
 Joint weak-interference scaling near a detuning node, cubic width and exact above-ray coincidence: science/thermal_detuning.md
 Physical synthesis, resource interpretation, detuning and Lamb-shift boundaries: science/interpretation.md
@@ -26,7 +27,7 @@ For a first reading, follow the learning entry, use the selected source bridge a
 Preserve these distinctions:
 - The Hamiltonian has nondegenerate energy levels but repeated Bohr gaps.
 - Interference changes coherence transfer, not population rates or bare coherence self-damping. Full coherence eigenmodes can change.
-- Exact all-interference threshold formulas hold at inverse temperature zero. For weak interference and small inverse temperature at zero detuning, the exact local thresholds show that the interval closes on the critical thermal curve. Separate rigorous examples certify maximal-interference persistence.
+- Exact all-interference threshold formulas hold at inverse temperature zero. At zero detuning, the finite-temperature results cover both a weak-interference neighborhood and the inverse-temperature interval from 0.33 to 0.40 at maximal interference. Separate strict positive-temperature examples account for detuned and undetuned channels.
 - Two-way capacity is proved positive before the PPT boundary and zero from that boundary onward; its numerical value and unassisted capacity are not characterized.
 - The endpoint static symplectic geometry and general PPT/EB facts are imported ingredients. The account develops a matched Davies family and its exact dynamical boundaries.
 - The specified IZ splitting on the dissipative scale preserves populations and gives exact detuning closures at zero inverse temperature. Near a node, quadratic detuning offsets and cubic inverse-temperature paths give the joint width law. The result takes the clustered weak-coupling limit first. Fixed physical splitting followed by the fully secular limit is a different model.

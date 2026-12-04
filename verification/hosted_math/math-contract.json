@@ -276,6 +276,18 @@
       "index": 47,
       "source_sha256": "d26e37eb45b711400b1c60ab214daf0a90ca592873d290a979a15d0a3e87aca4",
       "expected_text": "δ<52⋅316⋅12499=399996<1369250000."
+    },
+    {
+      "path": "science/thermal_endpoint.md",
+      "index": 1,
+      "source_sha256": "a177a7cb4fdc4597d85d8742189c2b44ca0480a93ab9d6f783075aabefb1c327",
+      "required_text": ["0.34556661", "0.34556662"]
+    },
+    {
+      "path": "science/thermal_endpoint.md",
+      "index": 15,
+      "source_sha256": "dd16f0ee6a9c4b2af30663e9eee854e21c335f66836f01fe29987d278463be5b",
+      "required_text": ["F(β)=A+B", "g03g12"]
     }
   ]
 }

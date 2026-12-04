@@ -23,7 +23,8 @@ Each milestone is an understanding target with a central question, earlier depen
 | Check the exact entanglement lifetimes | [Threshold proof](../science/exact_thresholds.md), including the explicit EB construction |
 | Understand the communication consequence | [Operational meaning](../science/operational_meaning.md), including the local filter and adaptive PPT obstruction |
 | Find when weak interference stops separating the thermal onsets | [Local thermal thresholds](../science/thermal_thresholds.md) and [milestone M27](MILESTONES.md#m27--find-the-local-thermal-boundary) |
+| Determine the thermal boundary at maximal interference | [Separate transfer allocations and certified crossing](../science/thermal_endpoint.md) |
 | Explain the joint thermal and detuning scale | [Detuning reduction](../science/detuning.md), [cubic law](../science/thermal_detuning.md) and [milestone M28](MILESTONES.md#m28--close-and-reopen-the-entanglement-window-by-detuning) |
 | Reconstruct the finite matrices and figure | [Verification instructions](../verification/README.md) |
 
-The scientific pages are the authoritative statements of the results. The learning route distinguishes the exact infinite-temperature onset laws, their clustered detuning extension, the isolated positive-temperature certificates and the joint weak-interference law.
+The scientific pages are the authoritative statements of the results. The learning route distinguishes the exact infinite-temperature onset laws, the clustered detuning extension, the finite-temperature closure at maximal interference, the strict positive-temperature examples and the joint weak-interference law.

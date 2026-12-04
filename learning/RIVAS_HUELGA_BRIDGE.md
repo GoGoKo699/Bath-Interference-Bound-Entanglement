@@ -207,6 +207,8 @@ Their equality times are $`t_P`$ and $`t_E`$. The full-interpolation proof is su
 
 [Thermal thresholds](../science/thermal_thresholds.md) uses a local Gibbs filter to symmetrize the Choi populations. Temperature splits the four critical partial-transpose modes. Follow how the available positive margins constrain the minors of product vectors and how twirled products attain the constraint. This gives exact onset equations and a critical curve at weak interference. The separate [thermal extension](../science/thermal_extension.md) certifies a point at maximal interference using a generator perturbation bound.
 
+At maximal interference and zero detuning, the [finite-temperature closure proof](../science/thermal_endpoint.md) supplies each transfer with a separate pair of twirled product vectors. Check which aligned coherence is preserved by this allocation, then recover the ordered transition from the sign of the minor inequality at the first PPT time.
+
 ### 7. Split the paired frequencies on the dissipative scale
 
 The anchor's weak-coupling and secular calculations help distinguish the clustered and resolved limits. The later clustered construction retains the reference-frequency bath blocks and includes $`\delta IZ`$ in the slow Hamiltonian. It keeps the population dynamics fixed. At infinite temperature the two-dimensional transfer block lets us calculate the effective interference and derive exact closures and reopenings. A separate rational calculation proves a detuned PPT-entangled point at positive temperature. [Detuning proof](../science/detuning.md) · [Clustered weak-coupling attribution](../references/RELATED_WORK.md#clustered-weak-coupling-and-the-detuning-result)

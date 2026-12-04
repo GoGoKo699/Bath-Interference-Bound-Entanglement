@@ -12,6 +12,7 @@ An equilibrium reservoir can destroy the ability to communicate quantum informat
 6. [Detuning on the dissipative scale](detuning.md) gives the exact detuned channel classification, isolated threshold coincidences and a rational positive-temperature example.
 7. [Thermal scaling near a detuning node](thermal_detuning.md) gives the cubic width law and exact above-critical closure for the joint limit.
 8. [Physical interpretation and scope](interpretation.md) explains the matched comparison, the role of repeated gaps and the distinction from static channel geometry and driven population currents.
+9. [Thermal closure at maximal interference](thermal_endpoint.md) proves the transition and identifies the product-state decomposition at and above the critical inverse temperature.
 
 The [related-work account](../references/RELATED_WORK.md) identifies the imported results and closest comparisons. The [verification suite](../verification/README.md) independently constructs the finite matrices and checks the analytical formulas; finite checks support the written proofs without replacing them.
 
@@ -65,6 +66,8 @@ Let $`t_P(\eta)`$ and $`t_E(\eta)`$ be their respective unique equality times. F
 For the clustered detuning extension, a diagonal Hamiltonian term $`\delta IZ`$ leaves the full population process fixed. At $`\beta=0`$ the detuned channel is equivalent at each time to an undetuned channel with effective interference in $`[0,\eta]`$. For $`\eta>0`$, there is a nonempty PPT-entangled time interval except at a discrete sequence of detunings where the two thresholds coincide. The detuned positive-temperature example certifies strict persistence via a separate rational calculation. [Exact detuning reduction and certificate](detuning.md)
 
 At an order-$`\eta^2`$ offset from a detuning node, an order-$`\eta^3`$ inverse temperature competes with the remaining transfer. The joint limit gives a cubic width coefficient below a critical ray and exact coincident onsets strictly above it. [Joint thermal and detuning proof](thermal_detuning.md)
+
+At maximal interference and zero detuning, the first PPT channel switches from entangled to entanglement breaking at a unique critical inverse temperature in the checked interval from 0.33 to 0.40. A product-state allocation reaches the minor bound at the transition, which lies between 0.34556661 and 0.34556662. [Finite-temperature onset proof](thermal_endpoint.md)
 
 ## Why the comparison is controlled
 

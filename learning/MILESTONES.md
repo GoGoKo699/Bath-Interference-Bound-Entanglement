@@ -347,6 +347,8 @@ Each milestone records a central question, an understanding target, earlier-ID d
 
 **Sources.** **Anchor:** [RH §§1.2–1.3 and §5.2.8](RIVAS_HUELGA_BRIDGE.md#reading-route) give dynamical and thermal context. **Project:** [PPT mode splitting](../science/thermal_thresholds.md#thermal-splitting-of-the-ppt-onset), [exact separability](../science/thermal_thresholds.md#exact-separability-near-the-onset), [critical curve](../science/thermal_thresholds.md#threshold-and-width), and [the strict-interior certificate](../science/thermal_extension.md).
 
+**Maximal-interference extension.** At the first PPT time, identify the zero partial-transpose mode and use its vanished slack to reduce the minor inequality to one product of slacks. Follow how two pairs of twirled product vectors supply the two transfers separately and explain why the residual Gram matrix then settles closure at equality. [Finite-temperature onset proof](../science/thermal_endpoint.md)
+
 ### M28 — Close and reopen the entanglement window by detuning
 
 **Central question.** When can a frequency splitting close the interval even while the bath still transfers coherences?
@@ -381,4 +383,4 @@ Each milestone records a central question, an understanding target, earlier-ID d
 
 **Conceptual connection.** Thermal relaxation, loss of distillable entanglement, and a measure-and-prepare description are distinct properties whose relation depends on how the bath combines equal-frequency transition pathways.
 
-**Sources.** **Anchor:** [The RH reading route and bridge](RIVAS_HUELGA_BRIDGE.md#reading-route) supply the open-systems foundation; the synthesis uses the project's complete argument. **Project:** [Scientific overview](../science/README.md), [exact thresholds](../science/exact_thresholds.md), [operational meaning](../science/operational_meaning.md), [the thermal boundary](../science/thermal_thresholds.md), [clustered detuning](../science/detuning.md), [thermal scaling near a node](../science/thermal_detuning.md), and [interpretation and scope](../science/interpretation.md).
+**Sources.** **Anchor:** [The RH reading route and bridge](RIVAS_HUELGA_BRIDGE.md#reading-route) supply the open-systems foundation; the synthesis uses the project's complete argument. **Project:** [Scientific overview](../science/README.md), [exact thresholds](../science/exact_thresholds.md), [operational meaning](../science/operational_meaning.md), [the thermal boundary at weak interference](../science/thermal_thresholds.md), [closure at maximal interference](../science/thermal_endpoint.md), [clustered detuning](../science/detuning.md), [thermal scaling near a node](../science/thermal_detuning.md), and [interpretation and scope](../science/interpretation.md).
